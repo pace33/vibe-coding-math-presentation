@@ -1,10 +1,20 @@
 {
   "version": 1,
   "origin": "Google 뉴스 RSS 공개 검색 결과",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "note": "검색 결과 제목만 제공. 원문과 사실 여부는 학생이 확인.",
   "regionsChecked": 11,
   "items": [
+    {
+      "region": "충주시",
+      "title": "충주시농기센터, 농업전문지도연구회 우수 기관 선정",
+      "publisher": "충청일보",
+      "published": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GUUI2WFdrUV84VXVPaEVOcmNCbWlWSVFCdVVFVVd2eVRmT1BqWXYyWTF0RjAwa3RfWnF2eTk3b0g1by1uYW9MV19nOGhBX3ZIaTl0bHV3aWpqX0ZSaUhCdFUzZkhCR05pZDhHb0VhZXc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
     {
       "region": "영동군",
       "title": "영동군문화관광재단, 연말 맞아 다채로운 공연 선보여",
@@ -14,6 +24,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
+    },
+    {
+      "region": "진천군",
+      "title": "진천 농다리, 크리스마스트리 밝히고 겨울 관광객 맞는다",
+      "publisher": "경충일보",
+      "published": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13YWx2YTVENlNaUkcxRG84S0gxQzZ2Wk43Qk5hdUdPbG9XODh1NHdrTmdBVEVhV3ZYQmNlRW82am1nWmJqVnVmeC1lWTBSb1FyeW93VHd2Tlg?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
     },
     {
       "region": "보은군",
@@ -96,14 +116,14 @@
       "topicGroup": "관광환경"
     },
     {
-      "region": "진천군",
-      "title": "진천군 대표 관광명소 농다리, 크리스마스트리·야간경관으로 겨울밤 밝힌다",
-      "publisher": "내외뉴스통신",
+      "region": "괴산군",
+      "title": "농촌 일손 부족에 외국인 근로자 늘린다… 괴산군, 1171명 배정 신청",
+      "publisher": "현대경제",
       "published": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XckRpb3JwUTFlT0pweFk4Z0dYdTYwMHVKbUtTQnRsNVRuZzlueHhtS3BWLW12M2Q2RWhDS2VPcDVVRTh0OEtLZWEtMlZaRzk1dC1icUpMMzFyTnN5NUVpTjBwMWphSnBYaElITdIBcEFVX3lxTE1nUUVINERibm1Wdjc5RVFXc2dHVlpra3VHQWtTc3U0RGI2a0pjUDRZUlVyVVNyQnJzUEZrNEF0U3lCRlVDX25nTnN3T2N1aDl1WWIzZUJwSjRlNERGdlNRYWJSbFpIamFwNVJWNHlfSnU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNVnFKS2RpOHM0eE5DNE5OemhRclNPbUMwTFN5bTBxRUNBdkFMX1F6TjVsY3c0Z1dlZnAxQXZ5b2VxcWZ4SXJld2tfZzkzckc5bURNQnV2VnJ3cTY2LXotcFJURHhlRDFXYjFV?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
+      "topicGroup": "특화산업"
     },
     {
       "region": "괴산군",
@@ -111,16 +131,6 @@
       "publisher": "중부매일",
       "published": "2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLTNUOFc3SXNCVGdmYVZaU2dnN3h4dHhfNnF5Y2lMMzFVZTlNMzl5U3Zlb0FCOHBBVTBlWTBsX0ZZaWNSbS1FRWxra3dtbEFuLV9nUWJFRW05WklRZEZ3c2YyLW1sWUdySVRmSlJn0gFuQVVfeXFMUGQtM1Q4VzdJc0JUZ2ZhVlpTZ2c3eHh0eF82cXljaUwzMVVlOU0zOXlTdmVvQUI4cEFVMGVZMGxfRllpY1JtLUVFbGtrd21sQW4tX2dRYkVFbTlaSVFkRndzZjItbWxZR3JJVGZKUmc?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
-      "region": "괴산군",
-      "title": "농촌 일손 부족에 외국인 근로자 늘린다… 괴산군, 1171명 배정 신청",
-      "publisher": "현대경제",
-      "published": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNVnFKS2RpOHM0eE5DNE5OemhRclNPbUMwTFN5bTBxRUNBdkFMX1F6TjVsY3c0Z1dlZnAxQXZ5b2VxcWZ4SXJld2tfZzkzckc5bURNQnV2VnJ3cTY2LXotcFJURHhlRDFXYjFV?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -170,7 +180,7 @@
       "title": "청주시, 목재문화체험장 내 공공형 실내키즈카페 개장",
       "publisher": "동양뉴스",
       "published": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51aWtOazhIZm9pdF95TVFhV2xFRENmckE3OXJDRzV0WEJNZDQ4RWZiVnc2UGIyNXFpNnFZVjhqTU4xanVxUXRPMkI3TkF4bV90RDhVRUM5OW5IZzNVM1loS0lWTHViY0taMHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKb19xMnc4UnhTZ0ZUcENsc21ZVmJfQWdZS1NNa2pUMmFvMFFhUS0yVTZyRGVZUHhnMDd2N1ROSzdrby1VRXRPcFU2MlozWVViUzRab1FnelhLWnNtUkhmZC1vUFQ?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -327,10 +337,10 @@
     },
     {
       "region": "단양군",
-      "title": "단양군, 구경시장 식품위생업소에 위생용기·앞치마 배부",
-      "publisher": "신아일보",
+      "title": "단양군, 구경시장 내 식품위생업소 위생용품 배부",
+      "publisher": "금강일보",
       "published": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wNk9NYmQ1Ykpmc2JxdVFoeGpIaUc4WFNXV0RvU3NjVVhMX2l5SGpOUDFOY3hHWG1Qc1lEYjRidXRkcU9lZWtNVUhOcWtPaVpUUFpDMG01cGJWUGdZWUNtM2xKMDJ4REFNTXpFZTZObUo?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nWFc0LVZxM2ROQ2twUEotbHlvUkpxTVRpUFZORzg2MnNoRzRUckhsMm9uam92N0lEYjVFN01fSU4zdjl6TVVScUJXZWFDRjczczhWYWdfRk9IVVc3Q2Ezb2k4T3BpRVNBYXc?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -341,16 +351,6 @@
       "publisher": "뉴시스",
       "published": "2026-11-25",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Pa0czcjd3YlAtNXcybTFVb2xoWS1KT3luZ09lejVkWXMyX3JqTXdtUVBsUE1BdGNzcjFSY1VMUHFKMXI5WktyMXRDTVRxRnV3NDJLQ0VhLTlmNHVqeXZLNko0ZEU1VEljRVZqaHVFaEtzRW53RlRLbtIBeEFVX3lxTE1Pa0czcjd3YlAtNXcybTFVb2xoWS1KT3luZ09lejVkWXMyX3JqTXdtUVBsUE1BdGNzcjFSY1VMUHFKMXI5WktyMXRDTVRxRnV3NDJLQ0VhLTlmNHVqeXZLNko0ZEU1VEljRVZqaHVFaEtzRW53RlRLbg?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "충주시",
-      "title": "충북 충주시 고3 문화축제, ‘고3과 이으다 – 고3 놀장’성료",
-      "publisher": "청주일보",
-      "published": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RX3BtRlN2bzBXYk9zSHRNbnpaVElIaUd2cmlXTk9TNzY0dFplZF9PMHREaEtaTzlsZFBLdWR2S1R6eGpJblRRWFB6Ykw5ekpsV21uUVZXVXFGa2tuMHJVMGRCcUF3SUtjZmQ0?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -370,10 +370,10 @@
       "title": "보은군, 교통불편 70개 마을에 이동식 매점 투입",
       "publisher": "연합뉴스",
       "published": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50ZTR4dDQ0b3dtV1A1T0gxODA3amNvc19DYkczV0lhOUhhbzBDclhPV0VNTmg1UXBBOWlPN1htTHBNaXoxUFhPYXotSlZxaHBIZ1RnQmhaSm9PS0hCMmVEWNIBYEFVX3lxTE50ZTR4dDQ0b3dtV1A1T0gxODA3amNvc19DYkczV0lhOUhhbzBDclhPV0VNTmg1UXBBOWlPN1htTHBNaXoxUFhPYXotSlZxaHBIZ1RnQmhaSm9PS0hCMmVEWA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpZkN5QXdURTVpaDBmbm40d0ZNX1FCUHg4dkhJakJkSkNlTE5tdE1Ra3RSX01jR2MyTUZwSGg4czd0Y2ZhcnA4ZUM4VzV4RzhaLUJHQ2xuWWNXbGvSAWBBVV95cUxOdGU0eHQ0NG93bVdQNU9IMTgwN2pjb3NfQ2JHM1dJYTlIYW8wQ3JYT1dFTU5oNVFwQTlpTzdYbUxwTWl6MVBYT2F6LUpWcWhwSGdUZ0JoWkpvT0tIQjJlRFg?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
+      "topicGroup": "관광환경"
     },
     {
       "region": "보은군",
@@ -397,10 +397,10 @@
     },
     {
       "region": "괴산군",
-      "title": "괴산군, 상·하행 휴게소 2곳 군 최초 식품안심구역 지정",
-      "publisher": "충청매일",
+      "title": "괴산군, 중부내륙고속도로 휴게소 2곳 '식품안심구역' 지정",
+      "publisher": "뉴스1",
       "published": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40R0VpSEd2QllvblJhNHRKVVo3a1pSSzFLcWJVRFg1YnFfTWp5ZkVtanRRMHlaSXI0WDdBWTZHV09UQTJOV1h0bWctbHNsekRidm9pODBTaUJ2Yi0xeVRLTG1NSWtXdjVublE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RTS0tT3VYR0p0UldBYU14VTYtUEJuWWNTRnFkYVF6dS16QThreG1FZ1RKN0lnUlRyVEkwaHV2QjAtQmpNVUpjMnhzOEJyMUJpeTlTSHFYUmZGMlZGbVFZ?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"

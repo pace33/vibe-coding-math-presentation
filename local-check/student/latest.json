@@ -6,6 +6,16 @@
   "regionsChecked": 11,
   "items": [
     {
+      "region": "청주시",
+      "title": "청주시,‘생명이 흐르는 국가정원 프로젝트’본격 추진",
+      "publisher": "경충일보",
+      "published": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xVnkzQkdTYzBUTGFIVkQ1ekVrWGlmU0hYQ0Rnak1QU2hhek4yWmhad2M2MDhHeVhCbGl0cVJ1UEw0T2JPS1J2dk1QbGJwUEV0YnN4ekN1Zjc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
       "region": "충주시",
       "title": "충주시농업기술센터, 전문지도연구회 ‘우수기관’ 선정",
       "publisher": "충청매일",
@@ -64,6 +74,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
+    },
+    {
+      "region": "영동군",
+      "title": "영동군, 수확 후 토양검정으로 내년 농사 준비하세요",
+      "publisher": "메가충청뉴스",
+      "published": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91d0dsUVF6MnFDcmVGM0lTeUpvdEwwTDBLTGRfLWFWU3BnaWFrbFFIcE5TRUlRQWpfNEdabENQTlpVdzlVUi1ReXNqQWdEQnBtVm5jVk53T1lfZVlfbnJFY2tuX0lMaDR6WThQOQ?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
     },
     {
       "region": "증평군",
@@ -207,20 +227,20 @@
     },
     {
       "region": "괴산군",
-      "title": "괴산군, 내년 외국인 계절근로자 1천171명 신청…올해보다 17% 늘어",
-      "publisher": "중부매일",
+      "title": "농촌 일손 부족에 외국인 근로자 늘린다… 괴산군, 1171명 배정 신청",
+      "publisher": "현대경제",
       "published": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLTNUOFc3SXNCVGdmYVZaU2dnN3h4dHhfNnF5Y2lMMzFVZTlNMzl5U3Zlb0FCOHBBVTBlWTBsX0ZZaWNSbS1FRWxra3dtbEFuLV9nUWJFRW05WklRZEZ3c2YyLW1sWUdySVRmSlJn0gFuQVVfeXFMUGQtM1Q4VzdJc0JUZ2ZhVlpTZ2c3eHh0eF82cXljaUwzMVVlOU0zOXlTdmVvQUI4cEFVMGVZMGxfRllpY1JtLUVFbGtrd21sQW4tX2dRYkVFbTlaSVFkRndzZjItbWxZR3JJVGZKUmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNVnFKS2RpOHM0eE5DNE5OemhRclNPbUMwTFN5bTBxRUNBdkFMX1F6TjVsY3c0Z1dlZnAxQXZ5b2VxcWZ4SXJld2tfZzkzckc5bURNQnV2VnJ3cTY2LXotcFJURHhlRDFXYjFV?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
     },
     {
       "region": "괴산군",
-      "title": "농촌 일손 부족에 외국인 근로자 늘린다… 괴산군, 1171명 배정 신청",
-      "publisher": "현대경제",
+      "title": "괴산군, 내년 외국인 계절근로자 1천171명 신청…올해보다 17% 늘어",
+      "publisher": "중부매일",
       "published": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNVnFKS2RpOHM0eE5DNE5OemhRclNPbUMwTFN5bTBxRUNBdkFMX1F6TjVsY3c0Z1dlZnAxQXZ5b2VxcWZ4SXJld2tfZzkzckc5bURNQnV2VnJ3cTY2LXotcFJURHhlRDFXYjFV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLTNUOFc3SXNCVGdmYVZaU2dnN3h4dHhfNnF5Y2lMMzFVZTlNMzl5U3Zlb0FCOHBBVTBlWTBsX0ZZaWNSbS1FRWxra3dtbEFuLV9nUWJFRW05WklRZEZ3c2YyLW1sWUdySVRmSlJn0gFuQVVfeXFMUGQtM1Q4VzdJc0JUZ2ZhVlpTZ2c3eHh0eF82cXljaUwzMVVlOU0zOXlTdmVvQUI4cEFVMGVZMGxfRllpY1JtLUVFbGtrd21sQW4tX2dRYkVFbTlaSVFkRndzZjItbWxZR3JJVGZKUmc?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -327,16 +347,6 @@
     },
     {
       "region": "옥천군",
-      "title": "옥천군, 12월 로컬푸드 식농교육 요리교실 운영",
-      "publisher": "타임뉴스",
-      "published": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fVmFJcWtNMFpZYzZJQVpXRl9hY0FhNXJoUXlOaGc3ZHdhaTAyYmdqUHo3bTBkQ3FYLWd2dE11LUJjdEV2cXgyNHk3Vl92N2hqNGdvUw?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
-      "region": "옥천군",
       "title": "제3회 옥천군 기업인의 날 기념식 성료",
       "publisher": "K-Life TV",
       "published": "2026-11-26",
@@ -346,14 +356,14 @@
       "topicGroup": "기업산업"
     },
     {
-      "region": "영동군",
-      "title": "영동군, 영동군문화관광재단, 연말 맞아 다채로운 공연 선보인다 외 (11월27일 종합)",
-      "publisher": "충북데일리",
+      "region": "옥천군",
+      "title": "옥천군, 12월 로컬푸드 식농교육 요리교실 운영",
+      "publisher": "타임뉴스",
       "published": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lYkxIekRCcEJGWk5neUcxenNRcEt4cFk5VlVENENsSTBrSGlxX1RwYlpmSlI4bXZobTE4bnBlNGFSZHY4dmxLV2VQczRwRXNzRGJhQkczN1pkWUZHbFFUaHpn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fVmFJcWtNMFpZYzZJQVpXRl9hY0FhNXJoUXlOaGc3ZHdhaTAyYmdqUHo3bTBkQ3FYLWd2dE11LUJjdEV2cXgyNHk3Vl92N2hqNGdvUw?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
+      "topicGroup": "특화산업"
     },
     {
       "region": "괴산군",
@@ -434,16 +444,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
-    },
-    {
-      "region": "청주시",
-      "title": "[충북 12/17(목)] 청주시 목령복지관 느린학습아동 부모교육",
-      "publisher": "느린인뉴스",
-      "published": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzV0V3VWlQT2Zzc1hCc1g5aHozMlVhLU5EaXk2eVppdXlwNlI5bU9jVTlTT1c2cTlOSmtMWjFaTTlnc2QxZDJrU1VUbEEtdVk5WGo3MjZseVB4V3FQVWNtMW1ZeGs1bkg2bGMyME5tTHJuUQ?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
     }
   ]
 }

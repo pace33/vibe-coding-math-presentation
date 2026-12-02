@@ -1,6 +1,63 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#245b43"><title>원남초 오늘의 급식</title><style>
 :root{--green:#245b43;--ink:#202e25;--muted:#627368;--line:#dfe8df;--paper:#fff;--bg:#f3f6ee;--orange:#f6c16a}*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;color:var(--ink);line-height:1.55}button,input,a{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d38a24;outline-offset:3px}header{background:var(--green);color:white;padding:22px max(20px,calc((100% - 820px)/2)) 30px}header small{font-weight:650;letter-spacing:.06em;color:#c9e0cb}header h1{font-size:clamp(25px,5vw,36px);letter-spacing:-.045em;margin:6px 0 0}header p{margin:4px 0 0;color:#e5eee6;font-size:14px}main{max-width:860px;margin:0 auto;padding:18px 18px 36px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.toolbar strong{font-size:18px;letter-spacing:-.04em}.btn{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:700;min-height:46px}.btn:hover{background:#edf3e9}.today{background:var(--green);color:#fff;border-color:var(--green)}.today:hover{background:#194c36}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-bottom:14px}.day{background:white;border:1px solid var(--line);border-radius:14px;padding:10px 0;min-height:76px;display:grid;justify-items:center;gap:3px;font-size:12px;color:var(--muted)}.day b{font-size:22px;color:var(--ink);line-height:1.2}.day[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.day[aria-pressed=true] b{color:white}.day[data-today=true]:not([aria-pressed=true]){border:2px solid var(--green)}.day .sat{color:#4975b4}.day .sun{color:#b74543}.day[aria-pressed=true] span{color:white}.datebar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:4px 0 14px}.datebar input{min-width:0;border:1px solid var(--line);border-radius:10px;background:white;padding:8px 10px;max-width:155px;color:var(--ink)}.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4vw,30px);margin:0 0 14px;box-shadow:0 6px 24px #243f2910}.cardhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.eyebrow{font-size:12px;letter-spacing:.08em;color:var(--green);font-weight:800}.card h2{margin:4px 0 0;letter-spacing:-.05em;font-size:clamp(23px,4.8vw,32px)}.mealbadge{background:#fff0d6;color:#704509;padding:7px 12px;border-radius:99px;font-weight:800;white-space:nowrap;font-size:13px}.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:22px}.food{padding:13px 12px;display:flex;align-items:flex-start;gap:11px;background:#f7f8f3;border:1px solid #e9ede5;border-radius:14px;min-height:68px}.food .emoji{font-size:25px}.food strong{font-size:clamp(16px,3.6vw,20px);letter-spacing:-.03em;overflow-wrap:anywhere}.food small{display:block;font-size:11px;color:var(--muted);margin-top:3px}.nutrition{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}.metric{background:#f5f7f3;padding:12px 8px;border-radius:13px;text-align:center}.metric span{display:block;color:var(--muted);font-size:12px}.metric strong{font-size:clamp(17px,3.8vw,25px);letter-spacing:-.04em;color:var(--green);overflow-wrap:anywhere}.metric small{font-size:11px}.subheading{font-size:18px;letter-spacing:-.04em;margin:0}.hint{font-size:13px;color:var(--muted)}.empty{text-align:center;padding:34px 12px;color:var(--muted)}.empty .big{font-size:40px;display:block}.empty strong{display:block;color:var(--ink);font-size:20px;margin:8px 0}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.actions a,.official{display:inline-block;text-decoration:none;color:var(--green);font-weight:700}.footer{text-align:center;font-size:12px;color:var(--muted)}details{border-top:1px solid var(--line);padding-top:12px;margin-top:14px}summary{cursor:pointer;font-weight:700;color:var(--green)}.settings input{border:1px solid var(--line);padding:10px;border-radius:9px;width:min(100%,280px)}.settings button{margin-top:8px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}[hidden]{display:none!important}@media(max-width:480px){main{padding:14px 12px 24px}.btn{padding:9px 11px}.food{padding:11px 8px;gap:6px}.food .emoji{font-size:21px}.card{border-radius:18px}.nutrition{gap:5px}.metric{padding:10px 4px}.toolbar strong{font-size:16px}}@media(prefers-reduced-motion:no-preference){.card{animation:appear .2s ease-out}@keyframes appear{from{opacity:.6;transform:translateY(3px)}to{opacity:1;transform:none}}}
+
+/* Mobile-first touch and reading layout */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:break-word}
+.food>div,.cardhead>div,.toolbar strong,.datebar label{min-width:0}
+.btn,.day{touch-action:manipulation}
+.btn{min-height:48px}
+.official{display:flex!important;align-items:center;justify-content:center;text-align:center}
+@media(max-width:600px){
+ header{padding:14px 16px 17px}
+ header small{font-size:13px;letter-spacing:0}
+ header h1{font-size:27px;line-height:1.25;margin:4px 0 0}
+ header p{display:none}
+ main{padding:12px 10px max(24px,env(safe-area-inset-bottom))}
+ .toolbar{display:grid;grid-template-columns:75px minmax(0,1fr) 75px;gap:5px;margin-bottom:8px}
+ .toolbar .btn{padding:8px 4px;font-size:14px;white-space:nowrap;min-height:46px}
+ .toolbar strong{font-size:14px;line-height:1.35;text-align:center;word-break:keep-all;overflow-wrap:normal}
+ .week{gap:4px;margin-bottom:9px}
+ .day{min-height:60px;padding:6px 0 4px;border-radius:10px;font-size:12px;gap:1px}
+ .day b{font-size:21px}
+ .day span:last-child{height:15px;line-height:15px;font-size:10px}
+ .datebar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:5px;margin:0 0 11px}
+ .datebar .btn{padding:7px 3px;white-space:nowrap;font-size:13px}
+ .datebar label{width:100%;display:block}
+ .datebar input{display:block;width:100%;min-width:0;max-width:none;min-height:48px;padding:7px 4px;font-size:16px;text-align:center}
+ .datebar input::-webkit-date-and-time-value{text-align:center}
+ .card{padding:15px 13px;margin-bottom:10px;border-radius:17px}
+ .cardhead{gap:6px}
+ .card h2{font-size:23px;line-height:1.3}
+ .eyebrow{font-size:11px}
+ .mealbadge{font-size:12px;padding:5px 8px}
+ .menu{grid-template-columns:minmax(0,1fr);gap:5px;margin-top:13px}
+ .food{min-height:48px;align-items:center;gap:11px;padding:8px 10px;border-radius:10px}
+ .food .emoji{font-size:24px;flex:0 0 30px;text-align:center;line-height:1.2}
+ .food strong{font-size:19px;line-height:1.35;word-break:keep-all;overflow-wrap:anywhere}
+ .food small{font-size:12px;line-height:1.35;margin-top:2px;word-break:keep-all;overflow-wrap:anywhere}
+ .actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:6px;margin-top:10px}
+ .actions .btn{font-size:14px;padding:8px 5px;min-height:48px}
+ .nutrition{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:10px}
+ .metric{padding:10px 6px}
+ .metric span{font-size:13px}
+ .metric strong{font-size:23px}
+ .metric small{font-size:12px}
+ .hint{font-size:14px}
+ .empty{padding:22px 5px;font-size:14px}
+ .empty strong{font-size:19px}
+ .footer{padding:4px 4px;font-size:12px}
+}
+@media(max-width:350px){
+ .toolbar{grid-template-columns:65px minmax(0,1fr) 65px}
+ .toolbar .btn,.toolbar strong{font-size:12px}
+ .datebar .btn{font-size:12px}
+ .datebar input{font-size:14px}
+ .card h2{font-size:21px}
+ .food strong{font-size:18px}
+}
+
 </style></head><body><header><small>음성 원남초등학교</small><h1>🍽️ 오늘의 급식</h1><p>맛있는 하루, 건강한 우리!</p></header><main>
 <div class="toolbar"><button class="btn" id="prev" aria-label="지난 주">‹ 이전 주</button><strong id="weekTitle"></strong><button class="btn" id="next" aria-label="다음 주">다음 주 ›</button></div><div id="week" class="week" aria-label="요일 선택"></div><div class="datebar"><button class="btn today" id="today">오늘 급식</button><label><span class="sr">날짜 선택</span><input type="date" id="date"></label><button class="btn" id="refresh" aria-label="급식 새로고침">↻ 새로고침</button></div>
 <section class="card"><div class="cardhead"><div><div class="eyebrow" id="dayLabel">LUNCH MENU</div><h2 id="heading"></h2></div><span class="mealbadge">점심 · 중식</span></div><div id="content" aria-live="polite"></div><div class="actions"><button id="speak" class="btn" hidden>🔊 메뉴 읽어주기</button><a class="btn official" href="https://school.cbe.go.kr/wonnam-e/M0103080101/" target="_blank" rel="noopener noreferrer">학교 공식 식단표 ↗</a></div></section>

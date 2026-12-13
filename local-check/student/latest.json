@@ -6,6 +6,36 @@
   "regionsChecked": 11,
   "items": [
     {
+      "region": "보은군",
+      "title": "보은농기센터, 10년 연속 우수기관 선정",
+      "publisher": "충청매일",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13aXRhcmtpQWNlU3VNYmtWYVBXREpNSzdaY19KQTl5cjZyNEhvZHZjdEdSUzdZMU8wd2R0UzJRUldudFhmMVJOZVZqaGpOUEJxcWl1SW1MSU1ydlM0cDBEXzM4VEh4NVJfU1E?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
+    {
+      "region": "단양군",
+      "title": "충북 단양군, 관광객 환대서비스 교육… 130여 명 참석",
+      "publisher": "충청매일",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56M0I1WkFkLUdrTjByUXA2Uy10cUlxQ0QzZkt2cXFQbk9HaUZrMVQ4X1N5V1E0ek9WZ01fRlVHSEhTaFB3Tnc0bXFpcXFscktDQ3Q5dmctLXpqMnFJZS1qaDVCSGh4MXFFTkE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "단양군",
+      "title": "충북 단양군 연말 나눔 잇따라… 방한 의류 1억2천만 원 상당·후원금·장학금",
+      "publisher": "충청매일",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iMi1LVFoySldOS25MRTRoelVfWE9WMU1SaVJOVXcxYkdXRVRpTFBPcHRvbng3R29tc01OeVFnellVanEyUXJCNXRnVUVPdDhVWXFiV0U0VnRYVE1RSHUySjRjU0FwQlJRNFE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
       "region": "증평군",
       "title": "충북정책개발센터, ‘증평군 미래전략산업 정책컨설팅’ 실시",
       "publisher": "청주일보",
@@ -14,6 +44,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
+    },
+    {
+      "region": "진천군",
+      "title": "충북 진천 임상인 대표, 2026 대한민국 최고농업기술명인 선정",
+      "publisher": "www.pinenews.co.kr",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZYm5YWFc0dzFUc1RZMVJ1cmZrVUlRakx2aUp5ZHBWTHNQWFRrTDZBUzN2b3VDdVVodkNHc0JVRFU1ZVg4OUZr?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
     },
     {
       "region": "단양군",
@@ -56,14 +96,14 @@
       "topicGroup": "특화산업"
     },
     {
-      "region": "보은군",
-      "title": "보은 대청호, 4억 원 들여 조성한 수변전망대…호반 드라이브와 조선 관아 여행",
-      "publisher": "여행레저신문",
+      "region": "증평군",
+      "title": "충북도, 충북정책개발센터, ‘증평군 미래전략산업 정책컨설팅’ 실시 외 수시분-2",
+      "publisher": "충북데일리",
       "published": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcWVJWXZoYm5mX0dDa0Z6ZWpyNlVEN1NPc0lmSmI4THlYMkJaR2t6eFpYSjIzMU1jcEpyaWVmMzZsWFUycTFmZExKaFNMZEZaYk4xcXMtWjlfZ2RtOVk4WjAyQTh6X2ZkOF8tR05qM3VKaHdGSWhJd1Fsd0dvOTg4ZkNBbTdCbzFkVFVmZjFWcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMjB6Y3UtMWYtNlRyZi1ScUlocmctLU5hNDd2NkZIRnM1ZWZoWEg3T19kLXJiN2NPMXpjdGJlR1Q1eWczalhTNTJCNnJ3T1E0U0Rxc3RVYng3d004SHNQb0pB?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
+      "topicGroup": "기업산업"
     },
     {
       "region": "증평군",
@@ -74,16 +114,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
-    },
-    {
-      "region": "증평군",
-      "title": "충북도, 충북정책개발센터, ‘증평군 미래전략산업 정책컨설팅’ 실시 외 수시분-2",
-      "publisher": "충북데일리",
-      "published": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KMjB6Y3UtMWYtNlRyZi1ScUlocmctLU5hNDd2NkZIRnM1ZWZoWEg3T19kLXJiN2NPMXpjdGJlR1Q1eWczalhTNTJCNnJ3T1E0U0Rxc3RVYng3d004SHNQb0pB?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
     },
     {
       "region": "진천군",
@@ -137,6 +167,16 @@
     },
     {
       "region": "옥천군",
+      "title": "옥천군농업기술센터, 농업기계 교육훈련사업 우수기관 선정",
+      "publisher": "충청일보",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53U1NJdmpURDAzcHFhdU9UbUI4RUdzVFl0RUNtZktkOVRQTzRmbjJDcnlVc0NKeDhIS20zeDczWGtkc1RSSHpzUnZ4NHExTUFVa1J0RG1BTm0xSkU0UDVlQjZfNGc2V3lKYzNKV3BLdEg?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
+    {
+      "region": "옥천군",
       "title": "옥천군,연말 각종 평가에서 상복 터졌네!",
       "publisher": "K-Life TV",
       "published": "2026-12-10",
@@ -166,16 +206,6 @@
       "topicGroup": "특화산업"
     },
     {
-      "region": "옥천군",
-      "title": "옥천군농업기술센터, 농업기계 교육훈련사업 우수기관 선정",
-      "publisher": "충청일보",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53U1NJdmpURDAzcHFhdU9UbUI4RUdzVFl0RUNtZktkOVRQTzRmbjJDcnlVc0NKeDhIS20zeDczWGtkc1RSSHpzUnZ4NHExTUFVa1J0RG1BTm0xSkU0UDVlQjZfNGc2V3lKYzNKV3BLdEg?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
       "region": "증평군",
       "title": "증평군, 먹거리 돌봄사업으로 농업·복지 상생 모델 구축",
       "publisher": "경충일보",
@@ -187,30 +217,20 @@
     },
     {
       "region": "진천군",
-      "title": "충북 진천군 농업기술센터, ‘치유농업 유관기관 연계 활성화 사업’ 마무리… 어르신 정서·신체 활력 제고",
-      "publisher": "내외뉴스통신",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQkQ3N3ZVc2Q3VWQ0WjEyRDFNRGlJbGdvdG9BSTlYa0xrMEVaMF92OV9oamhaeDZoY2tKTmpjOTFIZS04d1F3YVlET0tCQ3ZoUlN3MGU4Rlp5MTRLZm93RFVqR2tOZkJld0d4d9IBcEFVX3lxTE1BbEgwWmhhNTdqRVRCZTE3aGVBTjFkbzZGVHRHXzRXUW5KSVBwVjgxZW1jOUlUaU5VUnJGQzZiUXlHRTRoWTNYLTZpZHNYVnRFWkg4SHMxOXFTemNkWDAzeXl5LXdVX1pVdE45ckszcXg?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
-      "region": "진천군",
-      "title": "충북 진천 임상인 대표, 대한민국 최고농업기술명인 선정",
-      "publisher": "충북일보",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZUJFXzNfS29keGtpUHdyZEhXYWY1S3lxdzJVUnN2SkV0a2FULThKS0toV3J6OTFIWTFkNTM1UWliNlo4S1U0Ymw5aGVIS0xQdFdjV3h5b0o1R1hNV2dwUERR?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
-      "region": "진천군",
       "title": "충북 진천 임상인 대표, ‘2026 대한민국 최고농업기술명인’ 선정",
       "publisher": "충청타임즈",
       "published": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0td2UzdFJHR0pHZ3BHTVh4T05GMDBvdTNKZmdTT042UE8wc2lfZV9EN0lFTjY4dk9ESWg4TE1xekItNHVYRC0yYVpyLTE1VFByakJHanNrOFh4S2x0bDVRUl9ib0lORU9B?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
+    {
+      "region": "진천군",
+      "title": "충북 진천군 농업기술센터, ‘치유농업 유관기관 연계 활성화 사업’ 마무리… 어르신 정서·신체 활력 제고",
+      "publisher": "내외뉴스통신",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQkQ3N3ZVc2Q3VWQ0WjEyRDFNRGlJbGdvdG9BSTlYa0xrMEVaMF92OV9oamhaeDZoY2tKTmpjOTFIZS04d1F3YVlET0tCQ3ZoUlN3MGU4Rlp5MTRLZm93RFVqR2tOZkJld0d4d9IBcEFVX3lxTE1BbEgwWmhhNTdqRVRCZTE3aGVBTjFkbzZGVHRHXzRXUW5KSVBwVjgxZW1jOUlUaU5VUnJGQzZiUXlHRTRoWTNYLTZpZHNYVnRFWkg4SHMxOXFTemNkWDAzeXl5LXdVX1pVdE45ckszcXg?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -234,26 +254,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
-    },
-    {
-      "region": "단양군",
-      "title": "충북 단양 대강면 지역사회보장협의체, 주거환경 정비",
-      "publisher": "충청매일",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lTjQxeWYtVm9jTHlnM2Rkb3FwQm5ueTIzTS1pclhfRDZ1UDV0LUxnc3VDR0dFME9iR3d1U25qRkJEX0p4TWpkakI0TFNFaUpDYURGZkRnX1U5cG1STnFaSVJfcGNWblRzREE?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "단양군",
-      "title": "충북 단양군보건의료원 개원 2년 만에…군민 의료 만족도 증가",
-      "publisher": "경향신문",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01SlBOSmlvMWRKR2dIVXVTTlFrbU9YeDlFclF3NTdadkcxSEI0eWN0Uk85bm4ybV9kWEVmajhsM0RzVE5LaFpUZVVkUG1jR1VlaFJ2dVRXeVlWUQ?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
     },
     {
       "region": "제천시",
@@ -337,20 +337,20 @@
     },
     {
       "region": "청주시",
-      "title": "충북문화재단, 청주산단서 연말 기획 프로그램 ‘Christmas:ON’ 개최",
-      "publisher": "중부매일",
+      "title": "반도체 훈풍 vs 입주 한파... 청주 집값 전망 갑론을박",
+      "publisher": "충청타임즈",
       "published": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zUlM5NGVRcUdDMzd4TExKY1pXemp0NXlMUUp4RnhHT1VOeDJxRnl1XzQ4WnZTdjlNMk9nZ0JycFUzXzFTMDd6cURvMm56RE1XZ3BlSW1IRktFZzQwaHZFRmt1Sk1lVEsta2fSAW5BVV95cUxPSFlrOVlHeGJLcDIzeFlIazdZTlV0eWxPbzU3TFgyRUJ4TC1SUW5kbmRUTEZTV2FYTFRmM0FUbE81dW9vUjlfOUtNNkN4U0I0NnNYN0h5YUxRUzNzUDdzT0VCbWJTNGJYN0FGb0E0UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zaFZCaF9kQnU4a0U4NnY5dGMxN205emV3MndUREY2YVhpTWY1NEwxVEsyQkE4d2xTNmJWSzZYa3RjVFp4TUltbktoX0VST2FLeF9PYVMzMnA0N2JyNlkwVDMzQVVFSUlH?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
+      "topicGroup": "특화산업"
     },
     {
       "region": "청주시",
-      "title": "충북 청주·증평서 교통사고 잇따라… 9명 부상",
-      "publisher": "대전일보",
+      "title": "[청주소식]청주시, AI로 자치법규 관리 자동화 등",
+      "publisher": "뉴시스",
       "published": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05N014SktHWFk3U3ZqcHFtdy1FZUxuOHZ3WjY3dGZySEpsYUhQeDJmN2dMdVl4aklna3prMkRaMkt5a01rc0JjX04zdi1TajhzZ0J1dzJSTWpPaUt3eGdPY3FJOGtzVzBhTms4M0VsZjhsX2vSAXNBVV95cUxNOTdNeEpLR1hZN1N2anBxbXctRWVMbjh2d1o2N3RmckhKbGFIUHgyZjdnTHVZeGpJZ2t6azJEWjJLeWtNa3NCY19OM3YtU2o4c2dCdXcyUk1qT2lLd3hnT2NxSThrc1cwYU5rODNFbGY4bF9r?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yS3htX3ZBSnZMc2NmVGotUVZJNTBVbzBuY0czRVV0MEZNTWhVSDF5TFNnd3BzbVFBWXRlUGZlM3o5TUtCYm9WbmJCakU1azI2Qms2alBMRHlUdjNkNzVDaUktWXdfYjlUUEQ2WFdiZU4wNEpHWHdPRdIBeEFVX3lxTE9yS3htX3ZBSnZMc2NmVGotUVZJNTBVbzBuY0czRVV0MEZNTWhVSDF5TFNnd3BzbVFBWXRlUGZlM3o5TUtCYm9WbmJCakU1azI2Qms2alBMRHlUdjNkNzVDaUktWXdfYjlUUEQ2WFdiZU4wNEpHWHdPRQ?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
@@ -361,16 +361,6 @@
       "publisher": "공뉴스",
       "published": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94ZU9NbkVMSnloQ2VPbjNyTkdZcjRZRUZrWVZCRmhfVTBHamt6aFZ4eHNoam9VWklxdTI2a2hnZmJ2a3pKNUJ0SkVCR3FpV0pnSjU3bUpjc2N2SXphbzRsS2VvaFhjRThvS1BjMA?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "제천시",
-      "title": "충북 제천시, 서울 명동서 ‘빨간오뎅 게릴라 미식회’ 열어… 제3회 제천빨간오뎅축제 알려",
-      "publisher": "청주일보",
-      "published": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQ3QxRnJOdTBLaXlhR1JtUXNyMTRUT0R3YXdQMUNmVmRhamdpQ3pFRnc1bXhPN0hWZGZaRURTUzZZTGVuMmF3Z0doMXdKbzR1TmNZRzFCTVh1MkVqd2YtdjhjR196azl2ZWc?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -394,6 +384,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
+    },
+    {
+      "region": "제천시",
+      "title": "충북 제천시, 서울 명동서 ‘빨간오뎅 게릴라 미식회’ 열어… 제3회 제천빨간오뎅축제 알려",
+      "publisher": "청주일보",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQ3QxRnJOdTBLaXlhR1JtUXNyMTRUT0R3YXdQMUNmVmRhamdpQ3pFRnc1bXhPN0hWZGZaRURTUzZZTGVuMmF3Z0doMXdKbzR1TmNZRzFCTVh1MkVqd2YtdjhjR196azl2ZWc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
     },
     {
       "region": "괴산군",

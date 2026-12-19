@@ -27,6 +27,16 @@
     },
     {
       "region": "청주시",
+      "title": "동일생활권 청주시·증평군 \"관광·먹거리·교통 등 협력하자\"",
+      "publisher": "연합뉴스",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IMkU2U1UxdU00Q0pDUVNoOXd6M3FLb1BlYTBNUXZFd09Qd0xYb3c0cTRPQjB2a2tWXzJXd0YtUHdiWmhtM2NQVU0tZVY5aTNOMzM5U0s0OGYwMVptLTFhcNIBYEFVX3lxTE9IMkU2U1UxdU00Q0pDUVNoOXd6M3FLb1BlYTBNUXZFd09Qd0xYb3c0cTRPQjB2a2tWXzJXd0YtUHdiWmhtM2NQVU0tZVY5aTNOMzM5U0s0OGYwMVptLTFhcA?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "청주시",
       "title": "중기부, 충북 청주에 제조창업 공유공장 개소",
       "publisher": "환경일보",
       "published": "2026-12-18",
@@ -44,16 +54,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
-    },
-    {
-      "region": "청주시",
-      "title": "증평군·청주시, 경계 허물고 충북 중부권 체류형 관광벨트 구축",
-      "publisher": "경충일보",
-      "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOQ2hscTNrTGdFWEh3bkpnQkExci1tQTNXd19YbmRVYXlwS0JUM2wwSDd3c0ZKVXFYUUZ2T01mUkdOVHk5STJBODV0emZMTGtsQTRCak1ZNGc?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
     },
     {
       "region": "충주시",
@@ -147,26 +147,6 @@
     },
     {
       "region": "증평군",
-      "title": "증평군·청주시, 경계 허물고 충북 중부권 체류형 관광벨트 구축",
-      "publisher": "경충일보",
-      "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOQ2hscTNrTGdFWEh3bkpnQkExci1tQTNXd19YbmRVYXlwS0JUM2wwSDd3c0ZKVXFYUUZ2T01mUkdOVHk5STJBODV0emZMTGtsQTRCak1ZNGc?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
-    },
-    {
-      "region": "증평군",
-      "title": "증평군·청주시, 체류형 관광벨트 구축···상생발전 협력 논의",
-      "publisher": "이뉴스투데이",
-      "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZTmUyand5RWhzWERDR1VYLVZtd2pxdURPQks0ejFxSWswQVBPOG9ZN1NuQ0x3ZGRYM3lGS1RKa09JSThyUnZNRmZlUTFucnQzd3lwN25GbTNzZUJIdTY0U0otOHRpNEJxcmp3bzBXTGzSAXRBVV95cUxPNl8tYUxSWk1kdmVJT1RTemsxQ2NYX2doUWxESXlIZkxLX3NucFlqSXRXMjJHUXJxUUp4cE0tcXN0OGhiV196OFdzeThXTDdmUWotMU1UYnZtdjFlZmtteG9iZmtsQll5dzVLQkhLQ2wyRXVEbg?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
-    },
-    {
-      "region": "증평군",
       "title": "이재영 증평군수, ㈜두산 전자BG 증평공장 방문…기업 성장 지원 논의",
       "publisher": "경충일보",
       "published": "2026-12-18",
@@ -177,10 +157,30 @@
     },
     {
       "region": "증평군",
+      "title": "증평군·청주시, 경계 허물고 충북 중부권 체류형 관광벨트 구축",
+      "publisher": "경충일보",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOQ2hscTNrTGdFWEh3bkpnQkExci1tQTNXd19YbmRVYXlwS0JUM2wwSDd3c0ZKVXFYUUZ2T01mUkdOVHk5STJBODV0emZMTGtsQTRCak1ZNGc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
+    },
+    {
+      "region": "증평군",
       "title": "동일생활권 청주시·증평군 \"관광·먹거리·교통 등 협력하자\"",
       "publisher": "연합뉴스",
       "published": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qb0s2TkN1aTJPZG9oZHFaSHVvbkJLbVEwZzIybHRxbVludjRUUmROWGlCdnRwNXo3TXFiX1VJRm1lNEZ5RzYyY3hpLXEyeUw5WHRuRkpfT2l4MEHSAWBBVV95cUxPSDJFNlNVMXVNNENKQ1FTaDl3ejNxS29QZWEwTVF2RXdPUHdMWG93NHE0T0IwdmtrVl8yV3dGLVB3YlpobTNjUFVNLWVWOWkzTjMzOVNLNDhmMDFabS0xYXA?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
+    },
+    {
+      "region": "증평군",
+      "title": "증평군·청주시, 체류형 관광벨트 구축···상생발전 협력 논의",
+      "publisher": "이뉴스투데이",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZTmUyand5RWhzWERDR1VYLVZtd2pxdURPQks0ejFxSWswQVBPOG9ZN1NuQ0x3ZGRYM3lGS1RKa09JSThyUnZNRmZlUTFucnQzd3lwN25GbTNzZUJIdTY0U0otOHRpNEJxcmp3bzBXTGzSAXRBVV95cUxPNl8tYUxSWk1kdmVJT1RTemsxQ2NYX2doUWxESXlIZkxLX3NucFlqSXRXMjJHUXJxUUp4cE0tcXN0OGhiV196OFdzeThXTDdmUWotMU1UYnZtdjFlZmtteG9iZmtsQll5dzVLQkhLQ2wyRXVEbg?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"

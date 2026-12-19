@@ -27,16 +27,6 @@
     },
     {
       "region": "청주시",
-      "title": "동일생활권 청주시·증평군 \"관광·먹거리·교통 등 협력하자\"",
-      "publisher": "연합뉴스",
-      "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IMkU2U1UxdU00Q0pDUVNoOXd6M3FLb1BlYTBNUXZFd09Qd0xYb3c0cTRPQjB2a2tWXzJXd0YtUHdiWmhtM2NQVU0tZVY5aTNOMzM5U0s0OGYwMVptLTFhcNIBYEFVX3lxTE9IMkU2U1UxdU00Q0pDUVNoOXd6M3FLb1BlYTBNUXZFd09Qd0xYb3c0cTRPQjB2a2tWXzJXd0YtUHdiWmhtM2NQVU0tZVY5aTNOMzM5U0s0OGYwMVptLTFhcA?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "청주시",
       "title": "중기부, 충북 청주에 제조창업 공유공장 개소",
       "publisher": "환경일보",
       "published": "2026-12-18",
@@ -54,6 +44,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
+    },
+    {
+      "region": "청주시",
+      "title": "증평군·청주시, 경계 허물고 충북 중부권 체류형 관광벨트 구축",
+      "publisher": "경충일보",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOQ2hscTNrTGdFWEh3bkpnQkExci1tQTNXd19YbmRVYXlwS0JUM2wwSDd3c0ZKVXFYUUZ2T01mUkdOVHk5STJBODV0emZMTGtsQTRCak1ZNGc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
     },
     {
       "region": "충주시",
@@ -127,16 +127,6 @@
     },
     {
       "region": "영동군",
-      "title": "영동군노인복지관, 2026년 충북영상자서전 영동군 사업단 성과공유회 성황리 개최",
-      "publisher": "시사일보",
-      "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96dmFZNTVvVHM3YmxIMUlmLThxZVlfQ2h0MERGNXBRanVoSDNGUGRqU3BUMDhEWGZZbjNOUVJmdlVUdVhLd3VfT3p5ei0?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "영동군",
       "title": "영동군, 2026년 농촌지도사업 종합평가회 개최",
       "publisher": "메가충청뉴스",
       "published": "2026-12-18",
@@ -146,14 +136,14 @@
       "topicGroup": "특화산업"
     },
     {
-      "region": "증평군",
-      "title": "이재영 증평군수, ㈜두산 전자BG 증평공장 방문…기업 성장 지원 논의",
-      "publisher": "경충일보",
+      "region": "영동군",
+      "title": "영동군노인복지관, 2026년 충북영상자서전 영동군 사업단 성과공유회 성황리 개최",
+      "publisher": "시사일보",
       "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQ1B5bEF0UmFtZW9UVGlHU29zUnhYVXNNT19XYmJRRFRMZURObDJNWWxXbHdTWVJ6VldNOWFiV25PeXB6eVl3NGZGVExaZG5SSE5CWEg0WlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96dmFZNTVvVHM3YmxIMUlmLThxZVlfQ2h0MERGNXBRanVoSDNGUGRqU3BUMDhEWGZZbjNOUVJmdlVUdVhLd3VfT3p5ei0?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
+      "topicGroup": "지역생활"
     },
     {
       "region": "증평군",
@@ -167,20 +157,30 @@
     },
     {
       "region": "증평군",
-      "title": "동일생활권 청주시·증평군 \"관광·먹거리·교통 등 협력하자\"",
-      "publisher": "연합뉴스",
+      "title": "증평군·청주시, 체류형 관광벨트 구축···상생발전 협력 논의",
+      "publisher": "이뉴스투데이",
       "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qb0s2TkN1aTJPZG9oZHFaSHVvbkJLbVEwZzIybHRxbVludjRUUmROWGlCdnRwNXo3TXFiX1VJRm1lNEZ5RzYyY3hpLXEyeUw5WHRuRkpfT2l4MEHSAWBBVV95cUxPSDJFNlNVMXVNNENKQ1FTaDl3ejNxS29QZWEwTVF2RXdPUHdMWG93NHE0T0IwdmtrVl8yV3dGLVB3YlpobTNjUFVNLWVWOWkzTjMzOVNLNDhmMDFabS0xYXA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZTmUyand5RWhzWERDR1VYLVZtd2pxdURPQks0ejFxSWswQVBPOG9ZN1NuQ0x3ZGRYM3lGS1RKa09JSThyUnZNRmZlUTFucnQzd3lwN25GbTNzZUJIdTY0U0otOHRpNEJxcmp3bzBXTGzSAXRBVV95cUxPNl8tYUxSWk1kdmVJT1RTemsxQ2NYX2doUWxESXlIZkxLX3NucFlqSXRXMjJHUXJxUUp4cE0tcXN0OGhiV196OFdzeThXTDdmUWotMU1UYnZtdjFlZmtteG9iZmtsQll5dzVLQkhLQ2wyRXVEbg?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
     },
     {
       "region": "증평군",
-      "title": "증평군-청주시, “자연이 잇는 체류형 관광벨트 구축하자”",
-      "publisher": "충북데일리",
+      "title": "이재영 증평군수, ㈜두산 전자BG 증평공장 방문…기업 성장 지원 논의",
+      "publisher": "경충일보",
       "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xSzdBSDJpbEJrYXdMMUI1S0pJSjdXQU01MS1uS1poTGM5RjJiSHRpejZQekhaaWJZMm5xTmFQTDcxazFQS1hNLXZObm16RkFUMnhtUzlJLVFjRHRzZDVlcXR3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OQ1B5bEF0UmFtZW9UVGlHU29zUnhYVXNNT19XYmJRRFRMZURObDJNWWxXbHdTWVJ6VldNOWFiV25PeXB6eVl3NGZGVExaZG5SSE5CWEg0WlE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "증평군",
+      "title": "동일생활권 청주시·증평군 \"관광·먹거리·교통 등 협력하자\"",
+      "publisher": "연합뉴스",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qb0s2TkN1aTJPZG9oZHFaSHVvbkJLbVEwZzIybHRxbVludjRUUmROWGlCdnRwNXo3TXFiX1VJRm1lNEZ5RzYyY3hpLXEyeUw5WHRuRkpfT2l4MEHSAWBBVV95cUxPSDJFNlNVMXVNNENKQ1FTaDl3ejNxS29QZWEwTVF2RXdPUHdMWG93NHE0T0IwdmtrVl8yV3dGLVB3YlpobTNjUFVNLWVWOWkzTjMzOVNLNDhmMDFabS0xYXA?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
@@ -237,20 +237,20 @@
     },
     {
       "region": "음성군",
-      "title": "영상/“감곡을 특화단지로!”…음성군, 충북 반도체 클러스터 지정 공동 건의",
-      "publisher": "음성타임즈",
+      "title": "상우산단 전력반도체 특화 속도···음성군, 충북 클러스터 지정 총력",
+      "publisher": "음성신문",
       "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FNDgtMEhWZk9Pd3RaeGw2elJMUEpla29DNDJtSzl6S0NnODlTb3lISFE4bWo5OXRjckxGWFV0R3NwT0lSSm1xc24xTmpOUkhDUGNDSldOVGx0MlgwQ1QteXRUNGVrYThhdWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GYzQxX0FhWmJoTUJXQkdneUhWV1Y5a1F5cmZFRGplNi1qQmhZaF8zVWpCbGNCZlBqaW1sTUExSFNJVDFVcjY5WjhuczBDSW5BTm1OLUt3dkhEQkh5Q1puTVl4N21URmUwdDBV?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
     },
     {
       "region": "음성군",
-      "title": "상우산단 전력반도체 특화 속도···음성군, 충북 클러스터 지정 총력",
-      "publisher": "음성신문",
+      "title": "음성군, 충북 반도체 클러스터 지정 공동 건의…감곡 특화단지 육성",
+      "publisher": "국제뉴스",
       "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GYzQxX0FhWmJoTUJXQkdneUhWV1Y5a1F5cmZFRGplNi1qQmhZaF8zVWpCbGNCZlBqaW1sTUExSFNJVDFVcjY5WjhuczBDSW5BTm1OLUt3dkhEQkh5Q1puTVl4N21URmUwdDBV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBbTR4SWlDc19OTDg2eXRvQ1NaU0ZiX0Y4Y0VpZ0dyTlVZbzhvOW9GanVUNW01R2hKSno3cjJUTTV1U19WOGYwNGE2ZV9DTzliYnZaNjh1alpUallvd0F0X3k3dlF2eWVJaFdNbzJn?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -397,13 +397,13 @@
     },
     {
       "region": "영동군",
-      "title": "영동군 ‘2026 군정 10대 뉴스’ 선정",
-      "publisher": "충청매일",
+      "title": "충북 영동군, ‘2026 군정 10대 뉴스’ 선정",
+      "publisher": "청주일보",
       "published": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YOVNoNEE0WUZ0MmJvTHEwTEZMUlN4TFQtY1hlcHJLVm8zVUw1a2RMNnh2R3hGZzdFOGQyWWNWTTV1NzVrdl94c0k5eEF0Q2VvaEZGSlBRd3ZubTdDRERuQTZUZTM0YUNKR3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44OTQwNy1maXZXY1ZCVUh0S19MWFF3SjRnS0FQM0dkNkZOZms0aHJEZ0NfcUl1aDQ0RFdEeXRFTHJKcjdiM1ljNV9fZzlxMjJIenNfRGNUZU9KbGg3WEpBVy1FbDJlVkFXNGZz?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
+      "topicGroup": "지역생활"
     },
     {
       "region": "단양군",

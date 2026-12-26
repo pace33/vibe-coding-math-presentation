@@ -6,11 +6,31 @@
   "regionsChecked": 11,
   "items": [
     {
+      "region": "진천군",
+      "title": "진천군, 공공기관 2차 이전 후속 준비 본격화…안정적 정착 지원 총력",
+      "publisher": "경충일보",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fLVYxZnF1c0RfSmlDc0xzTkxzamhGZG8tOEd6VzdEUmF5WXNtMU9HaE5Sd0cwSUlYUzhDa1ZmZ25PYU5LaG5HbVNwYlhhNXVWdmEta01IZlY?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
       "region": "단양군",
       "title": "단양군, 단양 마늘 우량 종구 생산 기반 확충",
       "publisher": "충청일보",
       "published": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BdDhYa2NhcU9MWG82NVhEcDlEMDctVE03c1VoNHdZRnNwcjUtUHZXRS1uTTJSSV9sR3U5b05qU04wX3RNMm5HZVpibmJQdExrcjgxV3FBX1hYaTY4Ykc2VEJZREJkVU5aVlFESzZ3NDQ?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
+    {
+      "region": "단양군",
+      "title": "단양군, 마늘산업 체질 개선… 품질 경쟁력에 스마트 농업 더한다",
+      "publisher": "중도일보",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3M1NraTA4ekdORmFnNGVGQUtsZnpqU3FuR3IzdGdyU1lsZjZVZHRMLU83WjRMM2RYcTEyZ1g1RGI2Zkg0aWQ5bU4tVXdXWFRDMjhORC1VYjdFRVhLbGFrb1c5dDZYUDZZYjFvOA?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -147,6 +167,16 @@
     },
     {
       "region": "옥천군",
+      "title": "[인사] 충북 옥천군",
+      "publisher": "연합뉴스",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcnBZNHlfZ19vRXYtZGlGZFM1M01zal9tb0tMbnEyVFZEWWtmUlNCWkVTYmhBTmkyUDM3WWRSMWJDMmtYOUJlY295YXdVOW9XaTAyXzlnWHYzWDDSAWBBVV95cUxPU1ZwSXhNY2ZUMUh1bXRPZEo0ZVAwQVQtbkJtazU3SlJ0eHE4Wlc3SDFqNVpmbWloRU1obXNCOVFvWVNWU1BNWTEySVRMOGVmckZKTXdXaVJDWHl4Vm96cjM?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "옥천군",
       "title": "옥천군, 정원식물 공동연구 협약…묘목산업 경쟁력 강화",
       "publisher": "국제뉴스",
       "published": "2026-12-24",
@@ -154,16 +184,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
-    },
-    {
-      "region": "옥천군",
-      "title": "[인사] 충북 옥천군",
-      "publisher": "연합뉴스",
-      "published": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qcnBZNHlfZ19vRXYtZGlGZFM1M01zal9tb0tMbnEyVFZEWWtmUlNCWkVTYmhBTmkyUDM3WWRSMWJDMmtYOUJlY295YXdVOW9XaTAyXzlnWHYzWDDSAWBBVV95cUxPU1ZwSXhNY2ZUMUh1bXRPZEo0ZVAwQVQtbkJtazU3SlJ0eHE4Wlc3SDFqNVpmbWloRU1obXNCOVFvWVNWU1BNWTEySVRMOGVmckZKTXdXaVJDWHl4Vm96cjM?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
     },
     {
       "region": "영동군",
@@ -307,10 +327,10 @@
     },
     {
       "region": "옥천군",
-      "title": "옥천군·청산농협, 복지 사각지대 발굴·지원 ‘앞장’",
-      "publisher": "농민신문",
+      "title": "충북도립대, 옥천군노인복지관서 ‘상생 나눔’ 실천",
+      "publisher": "동양일보",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMNUo2NzBVTXVmQi1lTHpHanlpUTZzenAtdC1nTVpCbGQzWW01TkpZX0R0MlcybFFZbk1mZm9ubGY3OUZPaVRfOEJsZXk0N3JWSmI4UjRyNUVFZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwZFg1SlVxaVFWYnBNcnVwX2hrLWt3UG9WTGVaUDNLWFpSN2g4cHp3UTA0RzRDNUo5ODh2OTBqTlpvTDFHVmtGNzVDZFRaT2h2VXA5WnFkLTVJa0NGemY1OUIwamhwS0lXWkVj?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -321,16 +341,6 @@
       "publisher": "연합뉴스",
       "published": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SYlp4V2pocXl3Y085MnQtcHY1LUlERDlOY2NPM01HWDVFRFlSeTAwSmxYUXU2QXNzWXdrd2o2TkdDU2NyVUV4WEFzNGlrRktQT2FHWTJqQUVIQ0HSAWBBVV95cUxOMHNMTXpwLTVsMGRlMFhSS2p1bEhDeEcxZkpHcHhZa1NJTlpNMEVIUXVwaV9GMjQ1Y3dTRlRfeVJCMzZ2RTZrUXFYM251Mno1aloyWWFYa0QzeldpWFo0T0U?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "진천군",
-      "title": "충북 진천축협 이 장 환 상임이사",
-      "publisher": "축산신문",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZcGw4T2puU2VjRnFUV2VnWHdjbm14YWhBZmc5Qlc1ZHBrbmZTdEVzUHNqRExwZVJrZUFaSWtFWkI5Y19HZExXM1pEdVZxaTFHRUJ1ekNSei1JRHg1T1lSTGprSk1reGcy?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -387,20 +397,20 @@
     },
     {
       "region": "보은군",
-      "title": "[보은소식] 군, 청년문화예술패스 우수기관 뽑혀",
-      "publisher": "연합뉴스",
+      "title": "충북 보은군, 청년문화예술패스 사업 활성화 전국 우수기관 선정",
+      "publisher": "청주일보",
       "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWGdDcHNwVnk2a25tc21ZM2ZXVnVPbTlzb05wOTRFZ3V4R1Q0WTJVZDlJUGIwZmNVU25yTHhwSHVncFFDaTJzRE1jMDR6ek9lWUtmc2dJaHVOMkXSAWBBVV95cUxPbFhObHFsaXloLW9vOG9sZFBiaC1ZdGlZeTl1dHcyVTJXWFlfd2lucUpUVHNSZTVqVFRiX0NNSkJrS0JoRFhvZmxiaTZBZlZSYXp5bDFvUWRPQ0lYRHoydlk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aZlVjUjNYNTE4bTBBeVdvN256OFo2Mlh6Zk9wa0I3aDFEdnF6R28tc3FPZjRxbk56RWNPajFOak85LUFTdkdtOE41V1N3T09ieE9KZ1g4bHpyQl9NbVJhRXYzZ0RuM21kWkE?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
     },
     {
       "region": "보은군",
-      "title": "보은군, 청년문화예술패스 사업 전국 우수기관 선정",
-      "publisher": "충청도민일보",
+      "title": "보은군 청년문화예술패스 사업 전국 우수기관 선정",
+      "publisher": "충청매일",
       "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UcU1VU1dYaVZsQUZ4WnlRWEF4cm43QTc3NFFwekh0aTdxWHZvVWNPdDNaYUI0OXUzU2FhUjJhRmdkLVJMT2lvWW9HQUxLTE5KOV9pZ0pmV0xhWXY4cWJtelh6bVdhWl9EcmFMVw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kVGRERldnUjdoRXRjd21oT3Ywb1NhRER2REZsX1Z0ajNoLWgtTGpLVVBBdFZPWXRMU0JEY0RyRk5kOXZsZEtEeVgwZXJqZXU4YmR3Y0FqeF8zdGFpWTQxS3lsQjdXNVMxNUE?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -434,16 +444,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
-    },
-    {
-      "region": "단양군",
-      "title": "단양군, 대외평가·공모사업서 32건 성과… 정책 경쟁력 입증",
-      "publisher": "충청타임즈",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyZjhiR1RscWo2VVRCNy1hdk9aM01HRzdfNHE5OGpBdlFMNmdRV1lLZHRTVENnWV9mSnlrU0pZX1c4ZkJ3RmlodVhUNnJvT3FsU2h6R3g1a2ZiUkh1blFuejFvU1o1R3VM?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
     }
   ]
 }

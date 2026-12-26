@@ -6,6 +6,26 @@
   "regionsChecked": 11,
   "items": [
     {
+      "region": "단양군",
+      "title": "단양군, 단양 마늘 우량 종구 생산 기반 확충",
+      "publisher": "충청일보",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BdDhYa2NhcU9MWG82NVhEcDlEMDctVE03c1VoNHdZRnNwcjUtUHZXRS1uTTJSSV9sR3U5b05qU04wX3RNMm5HZVpibmJQdExrcjgxV3FBX1hYaTY4Ykc2VEJZREJkVU5aVlFESzZ3NDQ?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
+    {
+      "region": "제천시",
+      "title": "[뉴스 분석] 충북에 공공기관 16곳 오는데 북부권은 ‘0’…충주·제천 폭발한 소외론",
+      "publisher": "공뉴스",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKckpGWHotbnRIOHZRSUhlTzV1OUZUaWstbWt3cTIwV2U2bFFuT3JGaDVIRTVnTUFaR1VMV1dMdmEtUDRTR1VReWEzbjVTYWRiNGhielFyQllteW4xYUNCbTIxbVZ5cUJ2UWtZTg?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
       "region": "영동군",
       "title": "충북 영동군 지역사회보장협의체, 애플파이로 성탄 나눔",
       "publisher": "천지일보",
@@ -37,16 +57,6 @@
     },
     {
       "region": "청주시",
-      "title": "충북 청주시, 한국교통안전공단 이사장 표창 수상",
-      "publisher": "청주일보",
-      "published": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OUVZSWVdTYWJOcXl3M1VjclJWbmozUHZmX2xfM1ZjN2hhaGMtWnI1UWtRaXk3OUE2TzBUdGQ5a0wzVUN5YWozZVlTZDlFckdqNUl4d0FLaE8xVEN3VEhqbk9ENlhXVE5pUk04?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
-    },
-    {
-      "region": "청주시",
       "title": "청주 성안길, 크리스마스 캐럴·디저트 페스타…27일까지 축제",
       "publisher": "충청뉴스라인",
       "published": "2026-12-24",
@@ -54,6 +64,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
+    },
+    {
+      "region": "청주시",
+      "title": "충북 청주시, 한국교통안전공단 이사장 표창 수상",
+      "publisher": "청주일보",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OUVZSWVdTYWJOcXl3M1VjclJWbmozUHZmX2xfM1ZjN2hhaGMtWnI1UWtRaXk3OUE2TzBUdGQ5a0wzVUN5YWozZVlTZDlFckdqNUl4d0FLaE8xVEN3VEhqbk9ENlhXVE5pUk04?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
     },
     {
       "region": "충주시",
@@ -177,6 +197,16 @@
     },
     {
       "region": "증평군",
+      "title": "충북 증평군, 중국 칠대하시와 우호 넘어 미래산업 동반자로",
+      "publisher": "청주일보",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aTVlaSnpZSGxqd2JCTnlaX1dVLW1wRmMzdUVycUd2Q2MzVnhVWVVQYVF3Zm9lQ2JIRGlzQUhlQV9SQWp5RW1meEFWSlptQW5jYzl2aF9VTzMtam5NdE4zOEJodHFJTWpWQi1R?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "증평군",
       "title": "증평군, ‘산업 키우고 상권 살리고 농업 바꿨다’",
       "publisher": "공뉴스",
       "published": "2026-12-24",
@@ -191,16 +221,6 @@
       "publisher": "경충일보",
       "published": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOWUNNQkdidXdDM2k2RnVWRkJPS3JjM1dEeWwwVHhsUnRsR196WVByY0dnVGpLeEoyNk5abXhWYlVHbndQLTlMbkpQVlAxTlZINDhyMDV3ajI?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "증평군",
-      "title": "증평군, 산업의 내일 키우고 지역경제의 선순환 이끌다",
-      "publisher": "연합뉴스",
-      "published": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XSVRXbzlYX2M0UE1CMUJYQVpDaUFFZlltUXBwa2Fna2dUMVhObWRyU3dPVjJhdDVVQVFmbFB1UWY2TUx4aXlmUTgzUXR5bTdpLU9KN1UtVXZYNWM?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
@@ -257,16 +277,6 @@
     },
     {
       "region": "충주시",
-      "title": "충주시·공무원노조, ‘노사문화 우수행정기관’ 인증 현판 제막식 개최",
-      "publisher": "경충일보",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tZ2lKaHJCNHlPYlI0LXgtU3AxdmFrdEhaLWZiZ1Jrc1JKNnZ0aHhsNExCX015VjBYeFBkNkxyUVFYYXh6S3FFS3ZMRmJ3MUV1ZHpmWUx5bFk?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "충주시",
       "title": "충주시의회 \"공공기관 이전 충북 북부권 홀대…재검토 해야\"",
       "publisher": "뉴스핌",
       "published": "2026-12-23",
@@ -276,14 +286,14 @@
       "topicGroup": "관광환경"
     },
     {
-      "region": "제천시",
-      "title": "제천시 “공공기관 5곳 제천으로”… 충북도에 재배치 촉구",
-      "publisher": "공뉴스",
+      "region": "충주시",
+      "title": "충주시·공무원노조, ‘노사문화 우수행정기관’ 인증 현판 제막식 개최",
+      "publisher": "경충일보",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53UVh5X0FMdzk1SDJhWDc3RkJlOWFKdUVtXzRfdnhUSXRhN3ZZM0ZGY2dlRzNKci02N0V0NEVTcjFuWXFJTHlEazl0Q2RlOVYzbUFnam94NGlJdXFSS0h3akd4Z1Z6NDRuNjVscQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tZ2lKaHJCNHlPYlI0LXgtU3AxdmFrdEhaLWZiZ1Jrc1JKNnZ0aHhsNExCX015VjBYeFBkNkxyUVFYYXh6S3FFS3ZMRmJ3MUV1ZHpmWUx5bFk?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
+      "topicGroup": "지역생활"
     },
     {
       "region": "옥천군",
@@ -337,20 +347,20 @@
     },
     {
       "region": "음성군",
-      "title": "[공공기관 이전 ]음성군, 충북혁신도시 8개 기관 배치 환영",
-      "publisher": "충청매일",
+      "title": "현대자동차(주) 충북지역본부, 음성군장애인복지관에 지역사회 공헌기금 500만 원 전달",
+      "publisher": "대전일보",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cHg3M3pNa0VtdVJSU2Fob1p6cFU3WkktelZjUlo4NGhybGkxWjdnR2tfc0RTeGtqTC01a2k1bDdlRjJGcEowWlI1amFTR0pCMzN1WjJwSUxad2pINFlvemxlNjRVemZRTkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNlBZbk5zc2xGeWxZV3NrYmk2WndETFJ0UEdaT2RsWEtvZmRsWEFlWEd1eFdmS2ROeGpoUnhyVUM4Tllid1VBa3lDbzJkNF9VS1R6a0NpZ1FwLWw4QjY1a1oxVl8zLXVxSVJmOWp1VdIBc0FVX3lxTE8zZWpLc1ZaN05ZQnVkS0ZQc1dCVUFpSUJnWTRxRlNXT1NlbDVhQXlOTkQ0cDBUV1l3X2tiaGxyWWtwS2plMVoxMm1YdlBoZExHN19WUmhxX3pMbUNyV18ycWhYb25NNUF4Y2YyT1FuQVp3dnM?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
     },
     {
       "region": "음성군",
-      "title": "현대자동차(주) 충북지역본부, 음성군장애인복지관에 지역사회 공헌기금 500만 원 전달",
-      "publisher": "대전일보",
+      "title": "[공공기관 이전 ]음성군, 충북혁신도시 8개 기관 배치 환영",
+      "publisher": "충청매일",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNlBZbk5zc2xGeWxZV3NrYmk2WndETFJ0UEdaT2RsWEtvZmRsWEFlWEd1eFdmS2ROeGpoUnhyVUM4Tllid1VBa3lDbzJkNF9VS1R6a0NpZ1FwLWw4QjY1a1oxVl8zLXVxSVJmOWp1VdIBc0FVX3lxTE8zZWpLc1ZaN05ZQnVkS0ZQc1dCVUFpSUJnWTRxRlNXT1NlbDVhQXlOTkQ0cDBUV1l3X2tiaGxyWWtwS2plMVoxMm1YdlBoZExHN19WUmhxX3pMbUNyV18ycWhYb25NNUF4Y2YyT1FuQVp3dnM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cHg3M3pNa0VtdVJSU2Fob1p6cFU3WkktelZjUlo4NGhybGkxWjdnR2tfc0RTeGtqTC01a2k1bDdlRjJGcEowWlI1amFTR0pCMzN1WjJwSUxad2pINFlvemxlNjRVemZRTkE?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -424,16 +434,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
-    },
-    {
-      "region": "단양군",
-      "title": "단양군, 중앙부처·전문기관 평가서 32건 수상·선정",
-      "publisher": "충청뉴스라인",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uLXZjTlNYOWNSUW9vbThCNmR3U0NZXzNyeWIwMHROLUUwUU5wMlozSjNVWS0tcXdqWjhhVHQtVHJZc3ZhelV4clZlV3EtMHFQeXlsRkpaSF9SS1l2NkVmdWJEeHoxMWcwei1SbGp4VVfSAXNBVV95cUxQNmtPQ3FIcVR5WVQyTDFtdFFpNXp3OHcyZ3VBNnlFSGNiWnhUQ2VuTHJDaDdKd0N2M3paR3lBSUI3ckRfUkRmRmRsR05ra190d2hpSzN0Y3R2VlR4aDZjMmFzRVZ3eTgzeDhrRlBmbXU4aXJF?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
     },
     {
       "region": "단양군",

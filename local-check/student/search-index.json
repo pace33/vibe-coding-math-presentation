@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "requestsSucceeded": 44,
   "source": "Google 뉴스 RSS 정기 저장 자료(실시간 아님)",
   "note": "기사는 자동 검증되지 않았습니다.",
@@ -14,6 +14,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
+    },
+    {
+      "region": "증평군",
+      "title": "증평투어패스 올해 실이용객 2만 명 돌파, 전년 대비 50.7% 급증",
+      "publisher": "이트레블뉴스",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5YVnp1NC1IUDBjdXBrc3hERV93Y1RWOE8wS2xxSHRLMWNtZlg5Q1dlRmUxbHBNTVZ4aW1kSU12QmRyZkZk?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
     },
     {
       "region": "괴산군",
@@ -167,20 +177,20 @@
     },
     {
       "region": "증평군",
-      "title": "증평군, 산업·상권·농업 동반 성장 기반 다져",
-      "publisher": "이뉴스투데이",
+      "title": "충북 증평군, 중국 칠대하시와 우호 넘어 미래산업 동반자로",
+      "publisher": "청주일보",
       "published": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nbXl6UXVtMUNKVXpvbXphN21pMXg4bUcwLTJjV2FvSWtLeGQyMURvbnpfZkVxclJnWGtDTEtJeTE5ZHEtVVhXeDFkWXZva05EaVFWbmVxTzNKUW52R3hiZGw3REhEM3pnU25mOWs0R1TSAXRBVV95cUxPN3JkdGxhRmh3eFpPbEpvem1mVjVzenFGLVk5NWYxRWN4dnhPc1A3UE9HSW02Q29RX2JrX1Y2RDFlcTRXTXRDbFUtUkRGandib0J3VDRlNVVYVkdtazRlaUVRVGtWZ2p3X3ZGampRYWRHMk1TRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aTVlaSnpZSGxqd2JCTnlaX1dVLW1wRmMzdUVycUd2Q2MzVnhVWVVQYVF3Zm9lQ2JIRGlzQUhlQV9SQWp5RW1meEFWSlptQW5jYzl2aF9VTzMtam5NdE4zOEJodHFJTWpWQi1R?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
     },
     {
       "region": "증평군",
-      "title": "증평군, 산업·상권·농업 혁신으로 지역경제 성장 기반 강화",
-      "publisher": "뉴스티앤티",
+      "title": "증평군, 산업·상권·농업 동반 성장 기반 다져",
+      "publisher": "이뉴스투데이",
       "published": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SdDR2TTVyZHNjMUM3bjB5bTVDanVWdU9keHhBZFBMS0R5Q3RxT0xCUnRPdHpBcnRpbUE5M0NNZllDMlRqS0haRF9MVUtfY3JCNFozT2swZ3JhRDRuSmpNT0FIZjhBLTBjbEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nbXl6UXVtMUNKVXpvbXphN21pMXg4bUcwLTJjV2FvSWtLeGQyMURvbnpfZkVxclJnWGtDTEtJeTE5ZHEtVVhXeDFkWXZva05EaVFWbmVxTzNKUW52R3hiZGw3REhEM3pnU25mOWs0R1TSAXRBVV95cUxPN3JkdGxhRmh3eFpPbEpvem1mVjVzenFGLVk5NWYxRWN4dnhPc1A3UE9HSW02Q29RX2JrX1Y2RDFlcTRXTXRDbFUtUkRGandib0J3VDRlNVVYVkdtazRlaUVRVGtWZ2p3X3ZGampRYWRHMk1TRg?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
@@ -196,6 +206,16 @@
       "topicGroup": "관광환경"
     },
     {
+      "region": "진천군",
+      "title": "충북 진천에 산업단지형 분산에너지 시설 구축",
+      "publisher": "뉴스1",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEX0kzMnhpdF9VM2Z6OC02VlpWbkZzcUQ0U0xoZkVWWW9MWk1JMWp1WUtrQnNhSjdqU0M5WnYtVk9yMzIzaUtXSG90d0VycThvU0V0Y2dpY3lXX0ZJR2V3?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
       "region": "음성군",
       "title": "[인사] 충북 음성군",
       "publisher": "직썰",
@@ -204,6 +224,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
+    },
+    {
+      "region": "증평군",
+      "title": "증평군, 산업·상권·농업 혁신으로 지역경제 성장 기반 강화",
+      "publisher": "뉴스티앤티",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SdDR2TTVyZHNjMUM3bjB5bTVDanVWdU9keHhBZFBMS0R5Q3RxT0xCUnRPdHpBcnRpbUE5M0NNZllDMlRqS0haRF9MVUtfY3JCNFozT2swZ3JhRDRuSmpNT0FIZjhBLTBjbEE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
     },
     {
       "region": "영동군",
@@ -236,16 +266,6 @@
       "topicGroup": "특화산업"
     },
     {
-      "region": "진천군",
-      "title": "충북 진천에 산업단지형 분산에너지 시설 구축",
-      "publisher": "뉴스1",
-      "published": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEX0kzMnhpdF9VM2Z6OC02VlpWbkZzcUQ0U0xoZkVWWW9MWk1JMWp1WUtrQnNhSjdqU0M5WnYtVk9yMzIzaUtXSG90d0VycThvU0V0Y2dpY3lXX0ZJR2V3?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
       "region": "제천시",
       "title": "충북 제천시, 도라지와 황기 가공 시제품 품평회 개최",
       "publisher": "청주일보",
@@ -254,6 +274,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
+    },
+    {
+      "region": "청주시",
+      "title": "충북경찰청, 청주공항 교통환경 개선 관계기관 대책회의",
+      "publisher": "동양일보",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MQ3ZuUmg0ampSQ2FZc1J0Z0t2cUl5RXNfZmFnTHl6azFLcXlwV3pvclJPekt5Y0Uxd0s3c0VxaFJLaE5BR0dFSVpDOEZPWjA2cm5lZERndTFHVDl0dFZCQU51YTBKNnMxdXhj?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
     },
     {
       "region": "충주시",
@@ -357,16 +387,6 @@
     },
     {
       "region": "증평군",
-      "title": "증평군, 올해 증평투어패스 이용객 2만 명 돌파…\"가맹시설 확대\"",
-      "publisher": "청주노컷",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XWFZxWXFfQ2FTVDRhcGVta0xpMk9vMnpydHNfRHB3TEhDQzV5NXQ0WDNsT3pETy1LQUxSRW5FdmY0YzVfdVd1bUtrV1NIMDlS?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
-    },
-    {
-      "region": "증평군",
       "title": "증평투어패스 이용객 2만 명 돌파···체류형 관광·지역경제 활성화 견인",
       "publisher": "공뉴스",
       "published": "2026-12-23",
@@ -374,6 +394,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
+    },
+    {
+      "region": "진천군",
+      "title": "[인사] 충북 진천군",
+      "publisher": "연합뉴스",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SYlp4V2pocXl3Y085MnQtcHY1LUlERDlOY2NPM01HWDVFRFlSeTAwSmxYUXU2QXNzWXdrd2o2TkdDU2NyVUV4WEFzNGlrRktQT2FHWTJqQUVIQ0HSAWBBVV95cUxOMHNMTXpwLTVsMGRlMFhSS2p1bEhDeEcxZkpHcHhZa1NJTlpNMEVIUXVwaV9GMjQ1Y3dTRlRfeVJCMzZ2RTZrUXFYM251Mno1aloyWWFYa0QzeldpWFo0T0U?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
     },
     {
       "region": "진천군",
@@ -397,16 +427,6 @@
     },
     {
       "region": "진천군",
-      "title": "체육 공공기관 충북 이전…진천군, 스포츠 거점 조성 탄력",
-      "publisher": "아이뉴스24",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zN2tCZ0M2ZlNlUDdEWWJDOXJ0bXFuRXktel9yT3VxamY2TG50SmV2QVZmV2tYaG9lUmdHOG5DTkVlaEFHb2kwVGRTaw?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "진천군",
       "title": "iM뱅크, 인천 남동·충북 진천에 기업금융 거점 신설",
       "publisher": "이데일리",
       "published": "2026-12-23",
@@ -416,31 +436,11 @@
       "topicGroup": "기업산업"
     },
     {
-      "region": "진천군",
-      "title": "iM뱅크, 인천 남동·충북 진천에 기업센터지점 개점",
-      "publisher": "대구MBC",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13a29Ua2pHLTAwOFRFaG9BVnZUamEtV0dzSUJsVXprVmRfRXlFS1g4d0V3MDAwRGVraE1kRmtTUmM0amJRVVlOQUVWR20?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "진천군",
-      "title": "[인사] 충북 진천군",
-      "publisher": "연합뉴스",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SYlp4V2pocXl3Y085MnQtcHY1LUlERDlOY2NPM01HWDVFRFlSeTAwSmxYUXU2QXNzWXdrd2o2TkdDU2NyVUV4WEFzNGlrRktQT2FHWTJqQUVIQ0HSAWBBVV95cUxOMHNMTXpwLTVsMGRlMFhSS2p1bEhDeEcxZkpHcHhZa1NJTlpNMEVIUXVwaV9GMjQ1Y3dTRlRfeVJCMzZ2RTZrUXFYM251Mno1aloyWWFYa0QzeldpWFo0T0U?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
       "region": "음성군",
-      "title": "현대자동차(주) 충북지역본부, 음성군장애인복지관에 지역사회 공헌기금 500만 원 전달",
-      "publisher": "대전일보",
+      "title": "[공공기관 이전 ]음성군, 충북혁신도시 8개 기관 배치 환영",
+      "publisher": "충청매일",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNlBZbk5zc2xGeWxZV3NrYmk2WndETFJ0UEdaT2RsWEtvZmRsWEFlWEd1eFdmS2ROeGpoUnhyVUM4Tllid1VBa3lDbzJkNF9VS1R6a0NpZ1FwLWw4QjY1a1oxVl8zLXVxSVJmOWp1VdIBc0FVX3lxTE8zZWpLc1ZaN05ZQnVkS0ZQc1dCVUFpSUJnWTRxRlNXT1NlbDVhQXlOTkQ0cDBUV1l3X2tiaGxyWWtwS2plMVoxMm1YdlBoZExHN19WUmhxX3pMbUNyV18ycWhYb25NNUF4Y2YyT1FuQVp3dnM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cHg3M3pNa0VtdVJSU2Fob1p6cFU3WkktelZjUlo4NGhybGkxWjdnR2tfc0RTeGtqTC01a2k1bDdlRjJGcEowWlI1amFTR0pCMzN1WjJwSUxad2pINFlvemxlNjRVemZRTkE?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -464,6 +464,46 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
+    },
+    {
+      "region": "증평군",
+      "title": "증평군, 올해 증평투어패스 이용객 2만 명 돌파…\"가맹시설 확대\"",
+      "publisher": "청주노컷",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XWFZxWXFfQ2FTVDRhcGVta0xpMk9vMnpydHNfRHB3TEhDQzV5NXQ0WDNsT3pETy1LQUxSRW5FdmY0YzVfdVd1bUtrV1NIMDlS?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
+    },
+    {
+      "region": "진천군",
+      "title": "체육 공공기관 충북 이전…진천군, 스포츠 거점 조성 탄력",
+      "publisher": "아이뉴스24",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zN2tCZ0M2ZlNlUDdEWWJDOXJ0bXFuRXktel9yT3VxamY2TG50SmV2QVZmV2tYaG9lUmdHOG5DTkVlaEFHb2kwVGRTaw?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "진천군",
+      "title": "iM뱅크, 인천 남동·충북 진천에 기업센터지점 개점",
+      "publisher": "대구MBC",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13a29Ua2pHLTAwOFRFaG9BVnZUamEtV0dzSUJsVXprVmRfRXlFS1g4d0V3MDAwRGVraE1kRmtTUmM0amJRVVlOQUVWR20?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "음성군",
+      "title": "현대자동차(주) 충북지역본부, 음성군장애인복지관에 지역사회 공헌기금 500만 원 전달",
+      "publisher": "대전일보",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNlBZbk5zc2xGeWxZV3NrYmk2WndETFJ0UEdaT2RsWEtvZmRsWEFlWEd1eFdmS2ROeGpoUnhyVUM4Tllid1VBa3lDbzJkNF9VS1R6a0NpZ1FwLWw4QjY1a1oxVl8zLXVxSVJmOWp1VdIBc0FVX3lxTE8zZWpLc1ZaN05ZQnVkS0ZQc1dCVUFpSUJnWTRxRlNXT1NlbDVhQXlOTkQ0cDBUV1l3X2tiaGxyWWtwS2plMVoxMm1YdlBoZExHN19WUmhxX3pMbUNyV18ycWhYb25NNUF4Y2YyT1FuQVp3dnM?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
     },
     {
       "region": "청주시",
@@ -544,16 +584,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
-    },
-    {
-      "region": "청주시",
-      "title": "충북경찰청, 청주공항 교통환경 개선 관계기관 대책회의",
-      "publisher": "동양일보",
-      "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MQ3ZuUmg0ampSQ2FZc1J0Z0t2cUl5RXNfZmFnTHl6azFLcXlwV3pvclJPekt5Y0Uxd0s3c0VxaFJLaE5BR0dFSVpDOEZPWjA2cm5lZERndTFHVDl0dFZCQU51YTBKNnMxdXhj?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
     },
     {
       "region": "청주시",
@@ -716,16 +746,6 @@
       "topicGroup": "특화산업"
     },
     {
-      "region": "영동군",
-      "title": "영동군 농업인 실용교육 본격화",
-      "publisher": "충청도민일보",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMC02azlwNTFWMVA0VGxhOFE0dFZ4ZGRvbzEtMkE2V3ZtWF84WkR5dFNqNmVzamtoNHhENjFOTnhYZFFSS2lBcVpwS2tseFZ0MEJiR3Via05xSm1EZ3lzZ3prZ2JJVG1UQ2gzOQ?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
       "region": "증평군",
       "title": "증평군, 크리스마스 맞아 가족과 함께하는 문화·체험행사 풍성",
       "publisher": "공뉴스",
@@ -777,30 +797,10 @@
     },
     {
       "region": "진천군",
-      "title": "iM뱅크, 인천 남동·충북 진천 기업센터지점 개점",
-      "publisher": "매일신문",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzWUQtYUNFWWVzUWR1OUtTcV9OVTFzNXV2aDhsOTZ6M29HSHNnVHdTVWsxMG1BOWI5Y3ktdUxSQnpIa1FjVzI4NkQ4cXBha2xTYkswVV9BMGdzOWJIdnhoRy1n?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "진천군",
-      "title": "iM뱅크, 인천·충북 진천서 기업금융 영업기반 확대",
-      "publisher": "메트로신문",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTF9tMXhiLTFseWU3bzd3S3lTdWIyVTJ5c05kUXc0OXhxNUREdmhseUdMTGhoMG5zSWxCeHNWb2JMOVM2SVh3REVlUHNXTE1fVUU4QzJidF9JYVYyWDdyNg?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "진천군",
       "title": "iM뱅크, 인천 남동·충북 진천에 기업센터지점 잇달아 개점",
-      "publisher": "CNB뉴스",
+      "publisher": "대구노컷",
       "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11YlJZSWNKaHNVamIwS0ZJU1hDVW9RT2VkT0tZQ2RMbWc0SDhaSWJrRVp5am8yQUF5OC0wTFBXQ1U4MmRSNG80Q0FHNlhOR2p2cEpCM1Y0eGZISXpyNzdQYlk0czc3cG43bEJz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WN3U1Zk9fT0d4RXJqVGJ3UVZOUDh1Ml82aHNLZGlyU1BpRlNPWGZTdXM0eGY2ai1hRUNwOHpyUk1RSXFrb0RxdXFtS21WVzRm?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
@@ -811,26 +811,6 @@
       "publisher": "문화투데이",
       "published": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wVlA5V2cyVTUwejF4TW9SWkdzcjNkcl9NS3B4VXF2RDVwd2FvOHl0MWQzdWcyNXppdWhWb0NzZXNlZFNPVnFlZ3lEdmhhWV8zaG93ajBJOFBXbEMyNEp3RWRMVXZXbFMz?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "단양군",
-      "title": "충북 단양군 매포읍지역사회보장협의체, 취약계층 75가구에 염화칼슘",
-      "publisher": "충청매일",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTko1eUtjaEtjRVltb2pWX2oxM2Zzc0l5dVFKZjEtMXJQV2lBbzdsTk5vN3ZRNWtFNU95dVFfQ0laUTMtVi1TbGNaa1p4cW8xZkxlV2dYRnRQNFo1V3NsbWFWU3B2NlV1SHc?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
-    },
-    {
-      "region": "단양군",
-      "title": "단양교육지원청, 학생 집중 모니터링…맞춤형 통합지원 강화",
-      "publisher": "충청뉴스라인",
-      "published": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10Q3JSczBqaG1JbWY3YUhnYmFOaWtwSWprV1lGc3diZl9Udl9kRUt4MnQ5SjZVdWZqd0Zlc3FVeG5zaF9ld3JXOTlUUk4tdC1COHE4YW5lb0dVRmR2Wjc2d2dtWFZvb29MbTBVYUdZTnrSAXNBVV95cUxPVHhJRnJndjVYMG42SXdqNG5Oc3JtRzZEaThQNC04Nzg5S3B5TGlzSjYxNUN5Vm9HMldSSS1xd09LblgyaTNrWHdRazF6ZEtabDY2MzFOMldXakttNGx4c3k5UFVBMXY4Wkk4NFV6SWhBRS1F?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -854,6 +834,56 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
+    },
+    {
+      "region": "영동군",
+      "title": "영동군 농업인 실용교육 본격화",
+      "publisher": "충청도민일보",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMC02azlwNTFWMVA0VGxhOFE0dFZ4ZGRvbzEtMkE2V3ZtWF84WkR5dFNqNmVzamtoNHhENjFOTnhYZFFSS2lBcVpwS2tseFZ0MEJiR3Via05xSm1EZ3lzZ3prZ2JJVG1UQ2gzOQ?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
+    {
+      "region": "진천군",
+      "title": "iM뱅크, 인천 남동·충북 진천 기업센터지점 개점",
+      "publisher": "매일신문",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzWUQtYUNFWWVzUWR1OUtTcV9OVTFzNXV2aDhsOTZ6M29HSHNnVHdTVWsxMG1BOWI5Y3ktdUxSQnpIa1FjVzI4NkQ4cXBha2xTYkswVV9BMGdzOWJIdnhoRy1n?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "진천군",
+      "title": "iM뱅크, 인천·충북 진천서 기업금융 영업기반 확대",
+      "publisher": "메트로신문",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTF9tMXhiLTFseWU3bzd3S3lTdWIyVTJ5c05kUXc0OXhxNUREdmhseUdMTGhoMG5zSWxCeHNWb2JMOVM2SVh3REVlUHNXTE1fVUU4QzJidF9JYVYyWDdyNg?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "단양군",
+      "title": "충북 단양군 매포읍지역사회보장협의체, 취약계층 75가구에 염화칼슘",
+      "publisher": "충청매일",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTko1eUtjaEtjRVltb2pWX2oxM2Zzc0l5dVFKZjEtMXJQV2lBbzdsTk5vN3ZRNWtFNU95dVFfQ0laUTMtVi1TbGNaa1p4cW8xZkxlV2dYRnRQNFo1V3NsbWFWU3B2NlV1SHc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "단양군",
+      "title": "단양교육지원청, 학생 집중 모니터링…맞춤형 통합지원 강화",
+      "publisher": "충청뉴스라인",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10Q3JSczBqaG1JbWY3YUhnYmFOaWtwSWprV1lGc3diZl9Udl9kRUt4MnQ5SjZVdWZqd0Zlc3FVeG5zaF9ld3JXOTlUUk4tdC1COHE4YW5lb0dVRmR2Wjc2d2dtWFZvb29MbTBVYUdZTnrSAXNBVV95cUxPVHhJRnJndjVYMG42SXdqNG5Oc3JtRzZEaThQNC04Nzg5S3B5TGlzSjYxNUN5Vm9HMldSSS1xd09LblgyaTNrWHdRazF6ZEtabDY2MzFOMldXakttNGx4c3k5UFVBMXY4Wkk4NFV6SWhBRS1F?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
     },
     {
       "region": "단양군",
@@ -1176,16 +1206,6 @@
       "topicGroup": "특화산업"
     },
     {
-      "region": "단양군",
-      "title": "단양군, 도시가스 공급사업 국비 53억원 확보…충북 최다",
-      "publisher": "신아일보",
-      "published": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NDZGSUR4bzdzZWdDUDFyNHU1UnNqMTFLNV93T1kwc19PV0Zlb05WcFo5Y0dSQ2d4WFVlLVdrczZnanFjdXJiY3lxLU5xWjQ0bmhnZFhPYnNYVG5XTDJhS0FLMnNweGtGTEVzaklLSGc?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
       "region": "음성군",
       "title": "한국외식업 음성군지부, 충북교통장애인협회 음성군지회에 후원금 기탁",
       "publisher": "메가충청뉴스",
@@ -1194,6 +1214,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
+    },
+    {
+      "region": "단양군",
+      "title": "단양군, 도시가스 공급사업 국비 53억원 확보…충북 최다",
+      "publisher": "신아일보",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NDZGSUR4bzdzZWdDUDFyNHU1UnNqMTFLNV93T1kwc19PV0Zlb05WcFo5Y0dSQ2d4WFVlLVdrczZnanFjdXJiY3lxLU5xWjQ0bmhnZFhPYnNYVG5XTDJhS0FLMnNweGtGTEVzaklLSGc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
     },
     {
       "region": "보은군",
@@ -1457,13 +1487,23 @@
     },
     {
       "region": "음성군",
+      "title": "음성군, 기업·마을서 성금·장학금 ‘1천400만 원’…추위 녹이는 릴레이 온정",
+      "publisher": "충청매일",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ09mQVc3RXF0dzJiSjdMQlZkT2JQcE43LUtXN2VuazVVVXJWMFFnZE91ckR5OFg1eXZFZVdmZVlnNDBxYlhhYjhlaGpiNnQ4dzZ5UElIWDVmRHNOTm9NZnpudkx4aXNlckE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "음성군",
       "title": "음성군, 충북 반도체 클러스터 지정 공동 건의",
       "publisher": "충청일보",
       "published": "2026-12-20",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kc3lKN21GbGMwSjRlcVFaQnRlV0tEcXM0bXVuWlBNWWZRelZ2Q09uNlVNR2RXQ1VPcXF1cVFaMGpWcnNRRVRKWEJqbnduOXF2bldTX2NzOE95bmJHZU1yQ2JTTDJ5bG5TdU90dHN4dng?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
+      "topicGroup": "특화산업"
     },
     {
       "region": "음성군",
@@ -1494,16 +1534,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
-    },
-    {
-      "region": "음성군",
-      "title": "음성군, 기업·마을서 성금·장학금 ‘1천400만 원’…추위 녹이는 릴레이 온정",
-      "publisher": "충청매일",
-      "published": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MQ09mQVc3RXF0dzJiSjdMQlZkT2JQcE43LUtXN2VuazVVVXJWMFFnZE91ckR5OFg1eXZFZVdmZVlnNDBxYlhhYjhlaGpiNnQ4dzZ5UElIWDVmRHNOTm9NZnpudkx4aXNlckE?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
     },
     {
       "region": "진천군",
@@ -1786,6 +1816,16 @@
       "topicGroup": "관광환경"
     },
     {
+      "region": "충주시",
+      "title": "충주시-우먼클럽, 관광 활성화 및 상생발전 업무협약 체결",
+      "publisher": "경충일보",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Yd2wwVnR3aHUtbVNJUTZXcGJvNTRDT251SnUtZjRaX2F5bkVVS0ZqUVZiTzdDZ3VNNFdJLWk2aEwycllrYkVuNW1saVhTRGZQZTJqbU1kbHE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
+    },
+    {
       "region": "보은군",
       "title": "보은군농업기술센터, 올해 농작업 안전재해 예방분야 3관왕",
       "publisher": "뉴스1",
@@ -1934,16 +1974,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
-    },
-    {
-      "region": "충주시",
-      "title": "충주시-우먼클럽, 관광 활성화 및 상생발전 업무협약 체결",
-      "publisher": "경충일보",
-      "published": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Yd2wwVnR3aHUtbVNJUTZXcGJvNTRDT251SnUtZjRaX2F5bkVVS0ZqUVZiTzdDZ3VNNFdJLWk2aEwycllrYkVuNW1saVhTRGZQZTJqbU1kbHE?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
     },
     {
       "region": "진천군",
@@ -3987,6 +4017,16 @@
     },
     {
       "region": "단양군",
+      "title": "충북 단양군, 관광객 환대서비스 교육… 130여 명 참석",
+      "publisher": "충청매일",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56M0I1WkFkLUdrTjByUXA2Uy10cUlxQ0QzZkt2cXFQbk9HaUZrMVQ4X1N5V1E0ek9WZ01fRlVHSEhTaFB3Tnc0bXFpcXFscktDQ3Q5dmctLXpqMnFJZS1qaDVCSGh4MXFFTkE?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
+    },
+    {
+      "region": "단양군",
       "title": "충북 단양군 연말 나눔 잇따라… 방한 의류 1억2천만 원 상당·후원금·장학금",
       "publisher": "충청매일",
       "published": "2026-12-13",
@@ -3994,16 +4034,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "기업산업"
-    },
-    {
-      "region": "단양군",
-      "title": "충북 단양군, 관광객 환대서비스 교육… 130여 명 참석",
-      "publisher": "충청매일",
-      "published": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56M0I1WkFkLUdrTjByUXA2Uy10cUlxQ0QzZkt2cXFQbk9HaUZrMVQ4X1N5V1E0ek9WZ01fRlVHSEhTaFB3Tnc0bXFpcXFscktDQ3Q5dmctLXpqMnFJZS1qaDVCSGh4MXFFTkE?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
     },
     {
       "region": "단양군",
@@ -4327,20 +4357,20 @@
     },
     {
       "region": "진천군",
-      "title": "충북 진천 임상인 대표, 대한민국 최고농업기술명인 선정",
-      "publisher": "충북일보",
+      "title": "충북 진천군 농업기술센터, ‘치유농업 유관기관 연계 활성화 사업’ 마무리… 어르신 정서·신체 활력 제고",
+      "publisher": "내외뉴스통신",
       "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZUJFXzNfS29keGtpUHdyZEhXYWY1S3lxdzJVUnN2SkV0a2FULThKS0toV3J6OTFIWTFkNTM1UWliNlo4S1U0Ymw5aGVIS0xQdFdjV3h5b0o1R1hNV2dwUERR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQkQ3N3ZVc2Q3VWQ0WjEyRDFNRGlJbGdvdG9BSTlYa0xrMEVaMF92OV9oamhaeDZoY2tKTmpjOTFIZS04d1F3YVlET0tCQ3ZoUlN3MGU4Rlp5MTRLZm93RFVqR2tOZkJld0d4d9IBcEFVX3lxTE1BbEgwWmhhNTdqRVRCZTE3aGVBTjFkbzZGVHRHXzRXUW5KSVBwVjgxZW1jOUlUaU5VUnJGQzZiUXlHRTRoWTNYLTZpZHNYVnRFWkg4SHMxOXFTemNkWDAzeXl5LXdVX1pVdE45ckszcXg?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
     },
     {
       "region": "진천군",
-      "title": "충북 진천군 농업기술센터, ‘치유농업 유관기관 연계 활성화 사업’ 마무리… 어르신 정서·신체 활력 제고",
-      "publisher": "내외뉴스통신",
+      "title": "충북 진천 임상인 대표, 대한민국 최고농업기술명인 선정",
+      "publisher": "충북일보",
       "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQkQ3N3ZVc2Q3VWQ0WjEyRDFNRGlJbGdvdG9BSTlYa0xrMEVaMF92OV9oamhaeDZoY2tKTmpjOTFIZS04d1F3YVlET0tCQ3ZoUlN3MGU4Rlp5MTRLZm93RFVqR2tOZkJld0d4d9IBcEFVX3lxTE1BbEgwWmhhNTdqRVRCZTE3aGVBTjFkbzZGVHRHXzRXUW5KSVBwVjgxZW1jOUlUaU5VUnJGQzZiUXlHRTRoWTNYLTZpZHNYVnRFWkg4SHMxOXFTemNkWDAzeXl5LXdVX1pVdE45ckszcXg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OZUJFXzNfS29keGtpUHdyZEhXYWY1S3lxdzJVUnN2SkV0a2FULThKS0toV3J6OTFIWTFkNTM1UWliNlo4S1U0Ymw5aGVIS0xQdFdjV3h5b0o1R1hNV2dwUERR?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -4474,36 +4504,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
-    },
-    {
-      "region": "진천군",
-      "title": "진천 임상인 씨, '대한민국 최고농업기술명인' 선정",
-      "publisher": "뉴스핌",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPYzl4QWRxNHNHUFhKVEs1al9sSmp5THQ3N3VpNFU5M1pmVjVvZFdZTFp4TWhQY2pZR185X2QtMEIybVlyMDRDQ0tYSHJQcGFoaGxpNEdoRFhUa0Js?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
-      "region": "단양군",
-      "title": "충북 단양군보건의료원 개원 2년 만에…군민 의료 만족도 증가",
-      "publisher": "경향신문",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01SlBOSmlvMWRKR2dIVXVTTlFrbU9YeDlFclF3NTdadkcxSEI0eWN0Uk85bm4ybV9kWEVmajhsM0RzVE5LaFpUZVVkUG1jR1VlaFJ2dVRXeVlWUdIBX0FVX3lxTE0yRzhqbk9tV2xVT0R4emN0aGZwWmQ2dG81U3hPYnBfVEpPcWdQSTZaSXFRR0dOUl9TTzJEUmhkbG5LVGoxZnRESXhBTDBkMmFsLUhITVZITFU4TTNIekhr?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "보은군",
-      "title": "보은군, 2026 경제발전 인사이트 포럼 및 기업인의 날 행사 개최",
-      "publisher": "연합뉴스",
-      "published": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PSkpmVllXSWJHenkxV29LeU1xcmJ0VEZNUVc5c21ERERmN3N2bmZBYlRmQzFEemNoNlRkWnRMZjUtZ2lZY2tPVS1WYVJRb0RqRGJBcXZtencydFE?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
     }
   ]
 }

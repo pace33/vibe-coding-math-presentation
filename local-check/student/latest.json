@@ -1,7 +1,7 @@
 {
   "version": 1,
   "origin": "Google 뉴스 RSS 공개 검색 결과",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "note": "검색 결과 제목만 제공. 원문과 사실 여부는 학생이 확인.",
   "regionsChecked": 11,
   "items": [
@@ -337,10 +337,10 @@
     },
     {
       "region": "진천군",
-      "title": "[인사] 충북 진천군",
-      "publisher": "연합뉴스",
+      "title": "충북 진천축협 이 장 환 상임이사",
+      "publisher": "축산신문",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SYlp4V2pocXl3Y085MnQtcHY1LUlERDlOY2NPM01HWDVFRFlSeTAwSmxYUXU2QXNzWXdrd2o2TkdDU2NyVUV4WEFzNGlrRktQT2FHWTJqQUVIQ0HSAWBBVV95cUxOMHNMTXpwLTVsMGRlMFhSS2p1bEhDeEcxZkpHcHhZa1NJTlpNMEVIUXVwaV9GMjQ1Y3dTRlRfeVJCMzZ2RTZrUXFYM251Mno1aloyWWFYa0QzeldpWFo0T0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZcGw4T2puU2VjRnFUV2VnWHdjbm14YWhBZmc5Qlc1ZHBrbmZTdEVzUHNqRExwZVJrZUFaSWtFWkI5Y19HZExXM1pEdVZxaTFHRUJ1ekNSei1JRHg1T1lSTGprSk1reGcy?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
@@ -357,20 +357,20 @@
     },
     {
       "region": "음성군",
-      "title": "현대자동차(주) 충북지역본부, 음성군장애인복지관에 지역사회 공헌기금 500만 원 전달",
-      "publisher": "대전일보",
+      "title": "[공공기관 이전 ]음성군, 충북혁신도시 8개 기관 배치 환영",
+      "publisher": "충청매일",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNlBZbk5zc2xGeWxZV3NrYmk2WndETFJ0UEdaT2RsWEtvZmRsWEFlWEd1eFdmS2ROeGpoUnhyVUM4Tllid1VBa3lDbzJkNF9VS1R6a0NpZ1FwLWw4QjY1a1oxVl8zLXVxSVJmOWp1VdIBc0FVX3lxTE8zZWpLc1ZaN05ZQnVkS0ZQc1dCVUFpSUJnWTRxRlNXT1NlbDVhQXlOTkQ0cDBUV1l3X2tiaGxyWWtwS2plMVoxMm1YdlBoZExHN19WUmhxX3pMbUNyV18ycWhYb25NNUF4Y2YyT1FuQVp3dnM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cHg3M3pNa0VtdVJSU2Fob1p6cFU3WkktelZjUlo4NGhybGkxWjdnR2tfc0RTeGtqTC01a2k1bDdlRjJGcEowWlI1amFTR0pCMzN1WjJwSUxad2pINFlvemxlNjRVemZRTkE?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
     },
     {
       "region": "음성군",
-      "title": "[공공기관 이전 ]음성군, 충북혁신도시 8개 기관 배치 환영",
-      "publisher": "충청매일",
+      "title": "현대자동차(주) 충북지역본부, 음성군장애인복지관에 지역사회 공헌기금 500만 원 전달",
+      "publisher": "대전일보",
       "published": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cHg3M3pNa0VtdVJSU2Fob1p6cFU3WkktelZjUlo4NGhybGkxWjdnR2tfc0RTeGtqTC01a2k1bDdlRjJGcEowWlI1amFTR0pCMzN1WjJwSUxad2pINFlvemxlNjRVemZRTkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNlBZbk5zc2xGeWxZV3NrYmk2WndETFJ0UEdaT2RsWEtvZmRsWEFlWEd1eFdmS2ROeGpoUnhyVUM4Tllid1VBa3lDbzJkNF9VS1R6a0NpZ1FwLWw4QjY1a1oxVl8zLXVxSVJmOWp1VdIBc0FVX3lxTE8zZWpLc1ZaN05ZQnVkS0ZQc1dCVUFpSUJnWTRxRlNXT1NlbDVhQXlOTkQ0cDBUV1l3X2tiaGxyWWtwS2plMVoxMm1YdlBoZExHN19WUmhxX3pMbUNyV18ycWhYb25NNUF4Y2YyT1FuQVp3dnM?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"

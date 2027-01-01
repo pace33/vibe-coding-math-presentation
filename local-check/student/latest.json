@@ -1,7 +1,7 @@
 {
   "version": 1,
   "origin": "Google 뉴스 RSS 공개 검색 결과",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "note": "검색 결과 제목만 제공. 원문과 사실 여부는 학생이 확인.",
   "regionsChecked": 11,
   "items": [
@@ -87,6 +87,16 @@
     },
     {
       "region": "보은군",
+      "title": "보은 숙원 ‘청주공항~보은~김천 내륙철도’ 국가철도망 계획 최종 반영",
+      "publisher": "경충일보",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSNlZtWHdva1FWR1hVdGFVVjBPOUg1cmYtX1hRaU1YdVZncXlSZlNOVzdTaWlZUFhlNVhpLURCNXBGZzgyMVdkVUt6LThHUHhtUnhDUjlRcEg?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
+    },
+    {
+      "region": "보은군",
       "title": "보은군, 민선9기 핵심사업 추진에 힘 싣는다...2027년 조직개편 단행",
       "publisher": "타임뉴스",
       "published": "2026-12-31",
@@ -104,6 +114,26 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
+    },
+    {
+      "region": "증평군",
+      "title": "이재영 증평군수 “2027년 군정 핵심은 ‘정주 인프라 확충과 미래 성장’”",
+      "publisher": "굿모닝충청",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUVjVkWlZQcjV2TjdoMkRkWnkyUkNpbnVqMHdxdll2R2d0WWtMMjFaV2QwVHA0bW93MmcyVlBHREItem1qUUdOVFpMWVpRdjRHdXZZNkZpUlJtUHZ2UGg2N2VaLS1DTE1EdkpRRC1QekRlUQ?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "괴산군",
+      "title": "괴산군, 2026년 종무식 개최…한 해 군정 성과 돌아보고 새해 도약 다짐",
+      "publisher": "경충일보",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUT0ktWURPYkt1SXQtbnVyb3RRblRweUViNlB5N0ZjRWxGQkRocFVPYlVwcHdNNHlteEFOWGZ6U28wRkZxdmlteER0VGVFRWFvSG50eFFnRGo?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
     },
     {
       "region": "괴산군",
@@ -174,16 +204,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
-    },
-    {
-      "region": "보은군",
-      "title": "충북 보은군, 보청천 하상주차장 겨울철 썰매장 무료 운영",
-      "publisher": "이트레블뉴스",
-      "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE42QVpzVk50NWx3YXFGYkZaM2hHRURBazc0RFEyNVlNWGt3Z0VIeVZtbVM1WVBLR2hxVkRPMEY5MVFNYmdT?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "지역생활"
     },
     {
       "region": "옥천군",
@@ -267,16 +287,6 @@
     },
     {
       "region": "괴산군",
-      "title": "산림이 배출량 덮었다…괴산군, 충청권서 ‘탄소 순흡수’ 기록",
-      "publisher": "공뉴스",
-      "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fajNmS2VCb3ltSHpNQ2hFZmhvMlZpZzdnS2FucGE2eWd2Mnl4OE9VNlRUbTc3TEZWLXIyRnYzOU5BSHNlemlpTm1tdXczQzRYRkQyazJYQXRVX18tdE5OYUdDSGVxVkZpRUlkMA?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "괴산군",
       "title": "[인사] 충북 괴산군",
       "publisher": "연합뉴스",
       "published": "2026-12-30",
@@ -287,10 +297,10 @@
     },
     {
       "region": "음성군",
-      "title": "충북 음성군, 농업기계 임대료 감면율 50%에서 15%로 조정",
-      "publisher": "청주일보",
+      "title": "음성군, 농업기계 임대료 감면율 50%에서 15%로 조정",
+      "publisher": "동양뉴스",
       "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFOWE0ZTV3STljOElJMGhHWFRLbXZMWVpJdGloMU5aX2FtbEdWT2ZnUHQwZF9yTUY3MWY1WENycUk1WVZVTzVYTmgwWVFkUjRVZGt0Y1FUR0VKQXF1a3ZHallsWnl1LWhoWUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RTjFNSzQ0dEhqc2hjLWIxa3Nyb0g3bGRCT3lwTnF2b2U4dTBEOTNBbERZR3QyNWJ6TmxZRmNHU3hSc0lHX0hfY3RDbGlPM0EzTnZReDEtR2poNFhoZ0xJcUtqbHQ1dllvM1E?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -317,10 +327,10 @@
     },
     {
       "region": "음성군",
-      "title": "음성군, 농업기계 임대료 감면율 50%에서 15%로 조정",
-      "publisher": "동양뉴스",
+      "title": "충북 음성군, 농업기계 임대료 감면율 50%에서 15%로 조정",
+      "publisher": "청주일보",
       "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RTjFNSzQ0dEhqc2hjLWIxa3Nyb0g3bGRCT3lwTnF2b2U4dTBEOTNBbERZR3QyNWJ6TmxZRmNHU3hSc0lHX0hfY3RDbGlPM0EzTnZReDEtR2poNFhoZ0xJcUtqbHQ1dllvM1E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFOWE0ZTV3STljOElJMGhHWFRLbXZMWVpJdGloMU5aX2FtbEdWT2ZnUHQwZF9yTUY3MWY1WENycUk1WVZVTzVYTmgwWVFkUjRVZGt0Y1FUR0VKQXF1a3ZHallsWnl1LWhoWUE?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -394,16 +404,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
-    },
-    {
-      "region": "증평군",
-      "title": "증평군, 산업·상권·농업 혁신으로 지역경제 성장 기반 강화",
-      "publisher": "데일리뉴스",
-      "published": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNVGJsSWFodkJucTFZT3Q5UXdqMDM5cFRjdUhwUmVMUVhLUVdSOHZ1U2FBVV83NF9tbjFQR3NBN2NxQ3ppWXZqZlFlWllZMkM5cnBsUVBKZ19ESXprd0lSZnFDNmRGWkdNWG1oYjg0WVlpY3hSdHlXNXR1ZFlzTVFiZUtHb0t5Vi0zbWFzSmMxUXNfRThPNVNQQ0JEajNWdV8tVDZGd2RWOWo1WUVlWnZtWXFaSVAxRDh0NUNyU3JhWktxbEVoaFdhRHpfRXpMNUVFMWpzNGNlZ0ZubHloQ2NwMzVMeEdEemRqQmZNUEg4WHBIZDBIMXY5ajRwdHFxX3pLbXZGS0lLc25hbGVzT01iQXpaUndhWTNDdEdEMkd4MFphOEZyYTcydndOM0dvNEwtSnZXc05yLXdxSkhMYWZXZVFCazV1cFJ3ek5vZDNycnV4S2QzcXJOSnNxZ0QzRFFhTU9rbw?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
     },
     {
       "region": "진천군",

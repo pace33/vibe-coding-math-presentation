@@ -1,16 +1,26 @@
 {
   "version": 1,
   "origin": "Google 뉴스 RSS 공개 검색 결과",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "note": "검색 결과 제목만 제공. 원문과 사실 여부는 학생이 확인.",
   "regionsChecked": 11,
   "items": [
+    {
+      "region": "제천시",
+      "title": "제천시, 새해부터 시민 생활밀착형 지원 넓힌다",
+      "publisher": "충남일보",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iUk5qenNfZFdHZFU1VktzQk5RNXVZbW5jcG1XcEdCNXZMdWgxVkZ6TWtXYThHbko5eXlRVGJ6NTVfaXpLbUo2TGVvMGhVdlNNbUhTdlMxdkJ1MS1WWFltMGUtb3hBZUY0dUxUSzZlT1F4N3M?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "특화산업"
+    },
     {
       "region": "청주시",
       "title": "청주시, 새해 첫 하늘길 열며 국제관광 활성화 본격 시동",
       "publisher": "IPC종합뉴스",
       "published": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSTVjN0VtR1dFMHVVZW1hZ2RvVVBlZVJ3bEI1a000YXZBcUs2eFRaUHdTVWl1VzQzSDNtNDF6VUNFV2NlVGc3YjVoZG1ZSzR2bW5kUUdpMV9TTDRnYng5c25WNnc1elk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55c1JGcXFYenBUVGhxaEtFQzFiYUpLY1FFSElHTkhzTFQwbGc4VUUyeXRRU2xibThpc3RSOUxkMDhTN294M3VLVW5DYWFDVHZ0eE5UVVRfTGQ0MjJMcTFkVjdqMUVfZ0Nn?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
@@ -57,6 +67,16 @@
     },
     {
       "region": "보은군",
+      "title": "보은군, 민선9기 핵심사업 추진 위한 조직개편 단행",
+      "publisher": "경충일보",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zWW40N280MzNzQ1VEa3NHbUpUQ1JxMW8tZEVCcmtnbWxJUGMtd3A3Y2luY1U1Mk1QQUxsM3VBd2c4d0FLME1tZVBuS19EY3RnSE9qODdZelg?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "기업산업"
+    },
+    {
+      "region": "보은군",
       "title": "[신년사] 최재형 보은군수 \"정주여건 개선·스마트농업 대전환\"",
       "publisher": "뉴데일리 충청세종",
       "published": "2027-01-01",
@@ -74,6 +94,16 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
+    },
+    {
+      "region": "영동군",
+      "title": "영동군, 2027년 새해 해맞이 행사 개최…희망찬 새 출발 다짐",
+      "publisher": "경충일보",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11MW5xV3JjWU5ublM3bEs0bGpqM3h0SFlGRzktMDBFZXNYZ1dlVkc3RThsU29XY01adXpGTVNaOFNpQ0xIblo2SzNLb2RBZzRjb2ZuMEJ5SEk?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "지역생활"
     },
     {
       "region": "영동군",
@@ -167,16 +197,6 @@
     },
     {
       "region": "보은군",
-      "title": "충북 보은군 숙원 ‘청주공항~보은~김천 내륙철도’ 국가철도망 구축계획 최종 반영",
-      "publisher": "청주일보",
-      "published": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwRW5WY2pQdks3bkpBSDM2RXV3bzVONEFld2dqVEhZczY3MUdqbHVENVNyLVozVi1VS1FFVF82YlFDdk1SYkhZNzdESzFoRUF0UlRuam5EUUJjY3lITlNvN191X01yZlZZbWVR?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
-    },
-    {
-      "region": "보은군",
       "title": "박장호 보은군연합회장, 한농연 충북도연합회장 당선",
       "publisher": "보은사람들",
       "published": "2026-12-31",
@@ -244,16 +264,6 @@
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "지역생활"
-    },
-    {
-      "region": "제천시",
-      "title": "제4산업단지 정상화 등 제천시 10대 성과 발표",
-      "publisher": "아이뉴스24",
-      "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUSmFtLUg4T0VmYnZIazZuSjRuZ0taZEMxNG5rWDVoLTBOdzRWaGVla0FmVi05MEdqSFp5M2FNVEQ2X0VyQXBvTGw5Zw?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
     },
     {
       "region": "옥천군",
@@ -337,6 +347,16 @@
     },
     {
       "region": "음성군",
+      "title": "[신년인터뷰] 조병옥 음성군수 \"군민 중심 정주도시 만들 것\"",
+      "publisher": "연합뉴스",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIbnk4UXNZTFJWRy1WVGp0bldaTno2dVF5c3B1RlVYbUJhWWJxbUk1OUZjZ3Q2aFNHRFZEWjJtanNCQ0lRSXRGVl9HYW1ac2UzdllhX2tzNGpTWUHSAWBBVV95cUxNZDVQSWdIZlRjUHdnRHRzV25qa0IxYnh5U2dpTVp2aFVfRWpZN1ZRWlkza205dmV4WlV1Nk9jRnNISFZXQjMwX0Q3VnpPWkdmVFFDY0UxTVJ1Rm5nMTNrRmc?oc=5",
+      "verified": false,
+      "sourceType": "구글 뉴스 RSS 저장 결과",
+      "topicGroup": "관광환경"
+    },
+    {
+      "region": "음성군",
       "title": "음성군, 인구·일자리 늘고 생활 기반 확충…‘15만 자족도시’ 추진",
       "publisher": "공뉴스",
       "published": "2026-12-30",
@@ -346,11 +366,11 @@
       "topicGroup": "관광환경"
     },
     {
-      "region": "음성군",
-      "title": "음성군, 인구·일자리 늘려 2030 음성시 도약 발판 마련",
-      "publisher": "충청타임즈",
+      "region": "단양군",
+      "title": "'정부 투자펀드 1호'의 몰락…동부건설 발 뺀 단양 680억 사업, 완전자본잠식 굴욕",
+      "publisher": "땅집고",
       "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5b013c1hNV1J6cWFOUjdwRzZkeWp6aDlKNjF3UHZjcWJYOHFveHI2UzJWNjRBcENxVkRPTlgwMVlrTTJiaHVPTDRNYkdTTmFoZWFMb3lfdHRLUEg1MllWdDE1Mk9senc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWU96WElUOFdyZEttNFZGWERYVnoxOTIwSkpUbVdNR2haRzBmVlpTTGd3V29oanNPR3lwZVR6cFI1NmxFZ3RCNjJUQV9VZHV3Z3lHeUJCb0lKb1RNcTkzN1c0TXNzVWExcXAxb21sRFYxOWhMNkpOOWIzTjZXVDDSAXNBVV95cUxOWWxoR0FIODFBMHF4MU1fSXJTVVpULXVmUDVhWmtHSGRLMlRFS3lBZ3VIZHJ3S0pNWE8zeTU2ZW9lYXk5Vk95RjlhamM0Vk4xMkV6Mlc2YTRTaUJuYVVLTXhaR012SHpjM3ZvbEVUMklzeTk0?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "관광환경"
@@ -367,30 +387,10 @@
     },
     {
       "region": "단양군",
-      "title": "'정부 투자펀드 1호'의 몰락…동부건설 발 뺀 단양 680억 사업, 완전자본잠식 굴욕",
-      "publisher": "땅집고",
-      "published": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BWU96WElUOFdyZEttNFZGWERYVnoxOTIwSkpUbVdNR2haRzBmVlpTTGd3V29oanNPR3lwZVR6cFI1NmxFZ3RCNjJUQV9VZHV3Z3lHeUJCb0lKb1RNcTkzN1c0TXNzVWExcXAxb21sRFYxOWhMNkpOOWIzTjZXVDDSAXNBVV95cUxOWWxoR0FIODFBMHF4MU1fSXJTVVpULXVmUDVhWmtHSGRLMlRFS3lBZ3VIZHJ3S0pNWE8zeTU2ZW9lYXk5Vk95RjlhamM0Vk4xMkV6Mlc2YTRTaUJuYVVLTXhaR012SHpjM3ZvbEVUMklzeTk0?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "관광환경"
-    },
-    {
-      "region": "단양군",
       "title": "[인사] 충북 단양군",
       "publisher": "연합뉴스",
       "published": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4cDZEZl93cW5XN1dna2preHEwN2JyYmJQc2RtZ0xfS1NTejMzZktsY3lPUWNGRU1EZmI0OWVGMjM2Q0d1NGswTzhSZjRxSDAwXzBlbjZ0cVBZMnp2ZW9iZ9IBYEFVX3lxTFB4cDZEZl93cW5XN1dna2preHEwN2JyYmJQc2RtZ0xfS1NTejMzZktsY3lPUWNGRU1EZmI0OWVGMjM2Q0d1NGswTzhSZjRxSDAwXzBlbjZ0cVBZMnp2ZW9iZw?oc=5",
-      "verified": false,
-      "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
-    },
-    {
-      "region": "영동군",
-      "title": "영동군, 올해 일 잘한 '베스트 부서' 9곳 선정",
-      "publisher": "연합뉴스",
-      "published": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWT3Y3UXRvSTY4LW9sMlUydzFXNmk2WDBoY3dQLUNGWmFIWmgzcHp5dXZ2bHFPTUZUYWZQaXBTeFFudC1EbFVPNVJrclBBelNvVDl2bGJ0SXBHZTQ?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -403,14 +403,14 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VHdielozY2F5UE1VRXZBM0haR0ZIeFBRdVlzTERQSFBabGl5TE1QVmZ6MVZMd0pfdEJoSExmTnRlRnBVVGNlUmVnV3pGUkswbTlLMlNjVk15V1BaVzh6OElnR296cHdVS2c?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "특화산업"
+      "topicGroup": "지역생활"
     },
     {
       "region": "영동군",
-      "title": "영동군, 올해 최우수 부서에 스마트농업과 선정",
-      "publisher": "중부매일",
+      "title": "영동군, 올해 일 잘한 '베스트 부서' 9곳 선정",
+      "publisher": "연합뉴스",
       "published": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpWFNKUHdueDV4Q05VTUlWbHhISkZteEQyWnFNNV82dnM0bUZZd1ZZdjdTZ2MxOUdYa3lIendsU1hmSkp4M2o5RUc0RDBRYWZxQkprVHAtdUs1UWFlUWR2bTBYSEJFVTF2b3fSAW5BVV95cUxPRm4teWtQSm9SdFZTMW5rdVpibVBTb3RoX1p3UkZPczAwQUpqZ20yYzVmbVZya3JqRzA1WmdCU3NOZTB2cmo3TlFfaklURkdaSXR3MW01SEZ6VElfYW5KUzBHcEJmU0w1NUh3X2M5dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWT3Y3UXRvSTY4LW9sMlUydzFXNmk2WDBoY3dQLUNGWmFIWmgzcHp5dXZ2bHFPTUZUYWZQaXBTeFFudC1EbFVPNVJrclBBelNvVDl2bGJ0SXBHZTTSAWBBVV95cUxOX291eVJoX2ZDd3VZTkhMMlFqYWhadS1rbG9nTFljZlVpVjZJMEJVSmw5Nkg5allweDE5cE5TQmtGZ0ZJMTFKeVo4cW1meXdfeTJ4T0VqVU9raHVLTnJsN2Y?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
       "topicGroup": "특화산업"
@@ -437,13 +437,13 @@
     },
     {
       "region": "단양군",
-      "title": "단양군 '농어촌 기본소득 선정' 등 10대 군정 성과 발표",
-      "publisher": "굿모닝충청",
+      "title": "2027 단양 겨울놀이축제, 1월 언제 열릴까",
+      "publisher": "강릉뉴스",
       "published": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WkhtMXpSUVNTdzcxeVlxUFd4OUVpMGM2NlU1UUdVRVBGakUtWDV0QmFmSVFrcVA3S1RrSXFWMGpGRi03VG5GYmR3Ym00bDliMEdrWjhpenRJT2I0NmxuV0JVVElUR01yT2Z2bXlzcGl4Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zRHAybkpaTTRQem9BcC1zZWFCQkJrX283eVBpaVlRYlk5SkpMZF8wemJTTm1JTDE3NElXQTBvRUFsYTZpV0tUa21WTW5sVWhUd0xHajJwWmNhYUZKMW51b1hQN0d5M3laQzhuTFBEVQ?oc=5",
       "verified": false,
       "sourceType": "구글 뉴스 RSS 저장 결과",
-      "topicGroup": "기업산업"
+      "topicGroup": "지역생활"
     }
   ]
 }
